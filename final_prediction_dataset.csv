@@ -1,0 +1,2 @@
+User_ID,Age,Income_Level,Monthly_Income,Monthly_Expenditure,Savings_Rate_smart,Current_Savings,Risk_Tolerance,Financial_Goals,Goal_Target_Amount,Goal_Timeline,Food,Savings_Rate_invest,Savings_Rate,Cluster_Label,Predicted_Food_Expenditure,Predicted_Savings_Rate,Predicted_Investment
+1,30,Medium,50000.0,35300,0.294,10000.0,Moderate,Buy a car,200000,24,5000,0.2,0.294,Saver,5000.0,0.294,7350.0

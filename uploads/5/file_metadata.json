@@ -1,0 +1,10 @@
+{
+    "Receipt_May.pdf": {
+        "category": "receipt",
+        "document_type": "general"
+    },
+    "PhonePe_Statement_Sep2024_Sep2025.pdf": {
+        "category": "receipt",
+        "document_type": "general"
+    }
+}

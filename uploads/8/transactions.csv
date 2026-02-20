@@ -1,0 +1,131 @@
+Transaction_ID,User_ID,Merchant/Source,Amount,Date/Timestamp,Type
+856a4566,8,Received from Rucha More,30.0,"Mar 26, 2025 03:30 PM",CREDIT
+c2dc9fbe,8,Received from Siddhi Didi,12.0,"Mar 24, 2025 10:09 AM",CREDIT
+7e51d37b,8,Paid to Siddhi Didi,20.0,"Mar 18, 2025 05:59 PM",DEBIT
+5fabe72a,8,Paid to K K WAGH EDUCATION SOCIETY,1600.0,"Mar 17, 2025 08:06 PM",DEBIT
+6d642af4,8,Paid to,1655.0,"Mar 17, 2025 08:03 PM",DEBIT
+63dc3c6b,8,Paid to Nisha Didi KKW,16.0,"Mar 16, 2025 08:06 PM",DEBIT
+e0e224cb,8,Received from Siddhi Didi,1655.0,"Mar 16, 2025 06:38 PM",CREDIT
+3c292aeb,8,Paid to Siddhi Didi,20.0,"Mar 16, 2025 10:23 AM",DEBIT
+32095eef,8,Paid to OCEANIA  KSHETRIMAYUM,200.0,"Mar 15, 2025 10:46 PM",DEBIT
+317485e8,8,Paid to Nandini,150.0,"Mar 15, 2025 02:27 PM",DEBIT
+662abf5b,8,Paid to OCEANIA  KSHETRIMAYUM,250.0,"Mar 15, 2025 01:58 PM",DEBIT
+d72deb85,8,Paid to Akshay Chat Centre,20.0,"Mar 13, 2025 05:39 PM",DEBIT
+bad42383,8,Unknown Merchant,252.0,"Mar 12, 2025 05:56 PM",DEBIT
+87daf4b1,8,Paid to ANKUSH NANDU JADHAV,30.0,"Mar 12, 2025 12:32 PM",DEBIT
+d32c31c4,8,Paid to Devashri Jr,35.0,"Mar 10, 2025 10:14 PM",DEBIT
+7d94ebdf,8,Unknown Merchant,26.0,"Mar 09, 2025 06:28 PM",DEBIT
+e21f7258,8,Paid to Navinya medical,120.0,"Mar 08, 2025 09:58 PM",DEBIT
+17654c8a,8,Paid to Smile Dental Clinic,100.0,"Mar 08, 2025 09:17 PM",DEBIT
+4620f10d,8,Received from Devashri Jr,20.0,"Mar 07, 2025 03:08 PM",CREDIT
+40332c54,8,Received from Devashri Jr,12.0,"Mar 07, 2025 03:08 PM",CREDIT
+196148a1,8,Paid to Rucha More,40.0,"Mar 06, 2025 05:33 PM",DEBIT
+2a43397c,8,Paid to SAGUNA KACHARU DONDE,24.0,"Mar 06, 2025 05:04 PM",DEBIT
+419175ca,8,Received from Devashri Jr,516.0,"Mar 05, 2025 03:55 PM",CREDIT
+50e492fa,8,Paid to AVENUE SUPERMARTS LTD,1019.66,"Mar 05, 2025 03:11 PM",DEBIT
+d78605fe,8,Paid to Radhika Kkw,100.0,"Mar 05, 2025 12:41 PM",DEBIT
+b409003e,8,Paid to Mr Uday Pragnesh Shah,50.0,"Mar 03, 2025 01:19 PM",DEBIT
+270a1762,8,Received from KRISHNA  SINGH,50.0,"Mar 03, 2025 01:14 PM",CREDIT
+94d3f10f,8,Paid to Mr Uday Pragnesh Shah,50.0,"Mar 01, 2025 04:36 PM",DEBIT
+154a3d16,8,Received from SANCHIT MANIK SHELAKE,50.0,"Mar 01, 2025 04:13 PM",CREDIT
+1863aa86,8,Paid to BEAUTY & STYLE LAUNCH,200.0,"Feb 24, 2025 02:15 PM",DEBIT
+ac5270a3,8,Paid to Navinya medical,170.0,"Feb 24, 2025 01:13 PM",DEBIT
+ff21ae79,8,Paid to Nandini,20.0,"Feb 21, 2025 03:27 PM",DEBIT
+87858766,8,Paid to SHRI VARADA TEA AND SNACKS,20.0,"Feb 18, 2025 04:14 PM",DEBIT
+01f9b545,8,Paid to Devashri Jr,20.0,"Feb 15, 2025 06:17 PM",DEBIT
+98fc94f7,8,Paid to Samrudhi Pawar,45.0,"Feb 15, 2025 05:57 PM",DEBIT
+f03a3757,8,Received from Rucha More,20.0,"Feb 15, 2025 05:51 PM",CREDIT
+a4212c5b,8,Paid to Samrudhi Pawar,124.0,"Feb 15, 2025 07:59 AM",DEBIT
+91bd5478,8,Paid to Nandini,50.0,"Feb 12, 2025 08:49 PM",DEBIT
+76862c5c,8,Paid to Jai Mata DI South Indian,40.0,"Feb 11, 2025 12:37 PM",DEBIT
+090915db,8,Received from Siddhi Didi,50.0,"Feb 06, 2025 01:21 PM",CREDIT
+99384a46,8,Paid to Siddhi Didi,500.0,"Feb 06, 2025 12:04 AM",DEBIT
+f69c7aac,8,Received from Devashri Jr,20.0,"Feb 05, 2025 07:22 PM",CREDIT
+a2a546a0,8,Received from Devashri Jr,19.2,"Feb 05, 2025 07:21 PM",CREDIT
+49225529,8,Received from Devashri Jr,39.2,"Feb 05, 2025 06:53 PM",CREDIT
+12c581a1,8,Paid to Nisha Didi KKW,38.0,"Feb 05, 2025 06:53 PM",DEBIT
+a97e0c5e,8,Received from Nandini,17.0,"Feb 03, 2025 05:58 PM",CREDIT
+61aff521,8,Paid to Balaji Krupa Kirana,62.0,"Feb 01, 2025 06:20 PM",DEBIT
+20441ce6,8,Paid to Gaikwad Dairy,50.0,"Feb 01, 2025 06:15 PM",DEBIT
+5a60f269,8,Paid to ANKUSH NANDU JADHAV,22.0,"Jan 31, 2025 06:33 PM",DEBIT
+c1a334f8,8,Received from Devashri Jr,180.0,"Jan 30, 2025 10:18 PM",CREDIT
+cb1e5ccb,8,Received from Nandini,30.0,"Jan 30, 2025 11:10 AM",CREDIT
+227c1051,8,Paid to Nisha Didi KKW,170.0,"Jan 29, 2025 07:04 PM",DEBIT
+cffa913b,8,Paid to Shree Balaji Juies Center,180.0,"Jan 29, 2025 02:54 PM",DEBIT
+de704e51,8,Paid to SACHIN DAULAT SHELKE,300.0,"Jan 29, 2025 09:56 AM",DEBIT
+95f0939c,8,Paid to Hotel Saikrupa,60.0,"Jan 29, 2025 08:47 AM",DEBIT
+48c4c09d,8,Received from Siddhi Didi,22.0,"Jan 28, 2025 10:52 PM",CREDIT
+85ebecf4,8,Unknown Merchant,22.0,"Jan 28, 2025 10:44 PM",DEBIT
+c53fa710,8,Paid to Nandini,105.0,"Jan 28, 2025 10:25 PM",DEBIT
+bd590849,8,Received from Nandini,105.0,"Jan 28, 2025 10:22 PM",CREDIT
+d2337bce,8,Received from Devashri Jr,130.0,"Jan 28, 2025 08:46 PM",CREDIT
+fb481535,8,Paid to Shree Balaji Juies Center,60.0,"Jan 28, 2025 04:34 PM",DEBIT
+d301734d,8,Received from Srushti Yeole(Malegaon),20.0,"Jan 28, 2025 04:10 PM",CREDIT
+da80a1d3,8,Received from Srushti Yeole(Malegaon),20.0,"Jan 28, 2025 04:09 PM",CREDIT
+546b8167,8,Paid to GOLUS ROLL,20.0,"Jan 28, 2025 03:05 PM",DEBIT
+ad399549,8,Paid to GOLUS ROLL,180.0,"Jan 28, 2025 03:05 PM",DEBIT
+31be33d4,8,Unknown Merchant,63.0,"Jan 28, 2025 12:35 PM",DEBIT
+355a83c1,8,Paid to SACHIN DAULAT SHELKE,300.0,"Jan 28, 2025 08:50 AM",DEBIT
+ccda7032,8,Received from suchita patil,400.0,"Jan 26, 2025 04:29 PM",CREDIT
+522aa85e,8,Received from Nandini,60.0,"Jan 25, 2025 07:57 PM",CREDIT
+92c8b50d,8,Paid to Neha Jadhav( AI-DS),40.0,"Jan 25, 2025 02:47 PM",DEBIT
+30853ed2,8,Paid to GP CHAT BHANDAR,18.0,"Jan 24, 2025 06:30 PM",DEBIT
+18218912,8,Paid to SHUBH ALANKAR,10.0,"Jan 24, 2025 06:13 PM",DEBIT
+3b758050,8,Unknown Merchant,600.0,"Jan 24, 2025 03:23 PM",DEBIT
+6e5a33dd,8,Paid to Neha Jadhav( AI-DS),80.0,"Jan 24, 2025 01:06 PM",DEBIT
+d22d022a,8,Received from Siddhi Didi,150.0,"Jan 23, 2025 12:38 AM",CREDIT
+35737330,8,Paid to GOLUS ROLL,205.0,"Jan 22, 2025 12:37 PM",DEBIT
+b030e9c2,8,Paid to PRATAPRAO DINKARRAO CHAVAN,40.0,"Jan 21, 2025 11:29 AM",DEBIT
+bced1280,8,Paid to Aditya Xerox and stationery,36.0,"Jan 21, 2025 11:25 AM",DEBIT
+e289d7e9,8,Paid to Rucha More,130.0,"Jan 20, 2025 07:08 PM",DEBIT
+f2eada02,8,Received from Siddhi Didi,50.0,"Jan 19, 2025 10:15 PM",CREDIT
+4f67ce6e,8,Paid to Siddhi Didi,50.0,"Jan 19, 2025 10:14 PM",DEBIT
+22633644,8,Received from Siddhi Didi,30.0,"Jan 19, 2025 03:29 PM",CREDIT
+85f9b2fb,8,Paid to Devashri Jr,60.0,"Jan 19, 2025 03:15 PM",DEBIT
+1b27183a,8,Paid to Siddhi Didi,70.0,"Jan 19, 2025 03:13 PM",DEBIT
+b969e5f1,8,Received from Siddhi Didi,220.0,"Jan 19, 2025 01:03 PM",CREDIT
+7c983012,8,Received from Devashri Jr,190.0,"Jan 19, 2025 12:59 PM",CREDIT
+39ca5c8b,8,Paid to Peruchi Wadi,850.0,"Jan 19, 2025 12:59 PM",DEBIT
+ef41d16e,8,Paid to Devashri Jr,80.0,"Jan 18, 2025 07:00 PM",DEBIT
+3dc0b962,8,Paid to Ruchira Jawale(AI-DS),90.0,"Jan 18, 2025 05:35 PM",DEBIT
+719cad1f,8,Received from Nisha Didi KKW,18.0,"Jan 18, 2025 12:28 AM",CREDIT
+8e453ac3,8,Received from Siddhi Didi,15.0,"Jan 17, 2025 08:53 PM",CREDIT
+8c29bcca,8,Paid to ROYAL BAKERS AND SWE,35.0,"Jan 17, 2025 06:31 PM",DEBIT
+5ee3d9e3,8,Paid to Rekha Ramdas Bunde,40.0,"Jan 17, 2025 06:24 PM",DEBIT
+f3101b37,8,Received from Siddhi Didi,30.0,"Jan 16, 2025 09:59 PM",CREDIT
+174a99da,8,Paid to KARANS KHAU GALLI,90.0,"Jan 16, 2025 09:32 PM",DEBIT
+cbb24eb3,8,Received from Devashri Jr,10.0,"Jan 16, 2025 07:26 PM",CREDIT
+cf087fe2,8,Received from Siddhi Didi,10.0,"Jan 15, 2025 10:58 PM",CREDIT
+2813b281,8,Paid to Siddhi Didi,10.0,"Jan 15, 2025 10:56 PM",DEBIT
+5395a09d,8,Received from Siddhi Didi,10.0,"Jan 15, 2025 10:54 PM",CREDIT
+d81e0307,8,Paid to KARANS KHAU GALLI,30.0,"Jan 15, 2025 09:29 PM",DEBIT
+bd76ca52,8,Paid to PRIYANK RAVIKIRAN PHULPAGAR,64.0,"Jan 15, 2025 02:06 PM",DEBIT
+49ab4443,8,Paid to Neha Jadhav( AI-DS),200.0,"Jan 15, 2025 02:04 PM",DEBIT
+dfdc7564,8,Received from Siddhi Didi,90.0,"Jan 12, 2025 06:30 PM",CREDIT
+93d03325,8,Received from Devashri Jr,150.0,"Jan 12, 2025 06:20 PM",CREDIT
+79306892,8,Received from Siddhi Didi,40.0,"Jan 12, 2025 05:37 PM",CREDIT
+c200282c,8,Paid to SAYANTARA,205.0,"Jan 12, 2025 05:34 PM",DEBIT
+c6711cc4,8,Paid to AMBIKA COLLECTION,250.0,"Jan 12, 2025 04:53 PM",DEBIT
+de0c6e50,8,Received from Devashri Jr,70.0,"Jan 12, 2025 04:21 PM",CREDIT
+f483844a,8,Received from Siddhi Didi,60.0,"Jan 12, 2025 04:20 PM",CREDIT
+377570a3,8,Paid to The Juice Farm,40.0,"Jan 12, 2025 04:14 PM",DEBIT
+dbda454f,8,Paid to The Juice Farm,190.0,"Jan 12, 2025 04:14 PM",DEBIT
+9844493e,8,Paid to Prabhat Tea Depot,20.0,"Jan 12, 2025 03:59 PM",DEBIT
+ac8e572b,8,Paid to New India Book House,950.0,"Jan 12, 2025 02:48 PM",DEBIT
+b149caa2,8,Received from Siddhi Didi,950.0,"Jan 12, 2025 02:48 PM",CREDIT
+56867ce6,8,Received from Siddhi Didi,20.0,"Jan 12, 2025 02:45 PM",CREDIT
+1cd2f811,8,Received from Nandini,100.0,"Jan 10, 2025 06:51 PM",CREDIT
+48d81dd7,8,Paid to MOON LIGHT RESTO,130.0,"Jan 10, 2025 04:22 PM",DEBIT
+246996c8,8,Received from Neha Jadhav( AI-DS),130.0,"Jan 10, 2025 04:22 PM",CREDIT
+54175a54,8,Paid to GOLUS ROLL,135.0,"Jan 10, 2025 03:58 PM",DEBIT
+dc949ab5,8,Paid to GOLUS FOODS,45.0,"Jan 10, 2025 03:58 PM",DEBIT
+1d191031,8,Received from Rucha More,249.0,"Jan 10, 2025 02:51 PM",CREDIT
+28ee8186,8,Paid to RUCHA RAVINDRA MORE,249.0,"Jan 09, 2025 10:36 PM",DEBIT
+302ee002,8,Paid to Nandini,75.5,"Jan 07, 2025 06:29 PM",DEBIT
+195ff1f5,8,Paid to SHIVAJI KARBHARI GAVHANE,30.0,"Jan 07, 2025 04:02 PM",DEBIT
+a3b0e8bd,8,Paid to bhushan Mama,5000.0,"Jan 05, 2025 07:18 PM",DEBIT
+db5b864a,8,Paid to DATTA FOOTWEAR,10.0,"Jan 05, 2025 06:24 PM",DEBIT
+00470550,8,Paid to G P SWEETS,80.0,"Jan 04, 2025 03:55 PM",DEBIT
+b17f97bd,8,Received from Priti Magar,30.0,"Jan 02, 2025 05:14 PM",CREDIT
+6b92e1a9,8,Received from Neha Jadhav( AI-DS),40.0,"Jan 02, 2025 04:31 PM",CREDIT
+3bbd819b,8,Paid to MOON LIGHT RESTO,220.0,"Jan 02, 2025 04:30 PM",DEBIT

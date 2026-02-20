@@ -1,0 +1,89 @@
+[
+    {
+        "User_ID": 8,
+        "Cluster": "Saver",
+        "Predicted_Savings_Rate": 0,
+        "Predicted_Investment": 0,
+        "Actual_Spending": {
+            "Education": 18662.0,
+            "Food": 2573.0,
+            "Gifts": 842.0,
+            "Other": 136596.0,
+            "Personal Care": 120.0,
+            "Shopping": 2893.0,
+            "Transportation": 145.0
+        },
+        "Suggested_Spending": {
+            "Shopping": 32042.537999999997,
+            "Transportation": 24274.649999999998,
+            "Rent": 40457.75,
+            "Food": 32366.2,
+            "Travel": 32042.537999999997,
+            "Savings": 32366.2,
+            "Investment": 32366.2,
+            "Education": 24274.649999999998,
+            "Grocery": 24274.649999999998,
+            "Personal Care": 16183.1,
+            "Entertainment": 33013.524
+        }
+    },
+    {
+        "User_ID": 8,
+        "Document": "PhonePe_Statement_Sep2024_Sep2025",
+        "Cluster": "Saver",
+        "Predicted_Savings_Rate": 0.0,
+        "Predicted_Investment": 0.0,
+        "Actual_Spending": {
+            "Education": 18662.0,
+            "Food": 2573.0,
+            "Gifts": 842.0,
+            "Other": 136596.0,
+            "Personal Care": 120.0,
+            "Shopping": 2893.0,
+            "Transportation": 145.0
+        },
+        "Suggested_Spending": {
+            "Shopping": 32042.537999999997,
+            "Transportation": 24274.649999999998,
+            "Rent": 40457.75,
+            "Food": 32366.2,
+            "Travel": 32042.537999999997,
+            "Savings": 32366.2,
+            "Investment": 32366.2,
+            "Education": 24274.649999999998,
+            "Grocery": 24274.649999999998,
+            "Personal Care": 16183.1,
+            "Entertainment": 33013.524
+        }
+    },
+    {
+        "User_ID": 7,
+        "Document": "Receipt_May",
+        "Cluster": "Saver",
+        "Predicted_Savings_Rate": 0.0,
+        "Predicted_Investment": 0.0,
+        "Actual_Spending": {
+            "Education": 9205.0,
+            "Food": 2175.0,
+            "Gifts": 4802.0,
+            "Other": 5523.4,
+            "Personal Care": 1314.5,
+            "Shopping": 2129.66,
+            "Transportation": 36.0,
+            "Utilities": 10.0
+        },
+        "Suggested_Spending": {
+            "Shopping": 4988.72088,
+            "Transportation": 3779.3339999999994,
+            "Rent": 6298.889999999999,
+            "Food": 5039.112,
+            "Travel": 4988.72088,
+            "Savings": 5039.112,
+            "Investment": 5039.112,
+            "Education": 3779.3339999999994,
+            "Grocery": 3779.3339999999994,
+            "Personal Care": 2519.556,
+            "Entertainment": 5139.89424
+        }
+    }
+]

@@ -1,0 +1,398 @@
+Transaction_ID,User_ID,Merchant/Source,Amount,Date/Timestamp,Predicted_Category
+7451ef47,8,paid to mahadev xerox,25.0,2025-09-03 10:34:00,Other
+e09e65cd,8,unknown merchant,19.0,2025-08-31 15:41:00,Other
+eb6e2ba4,8,paid to dhanashri patil,70.0,2025-08-30 18:26:00,Other
+b9ae8cb4,8,paid to meena praveenkumar jain,20.0,2025-08-28 17:44:00,Other
+d0a667a4,8,paid to mahadev xerox,41.0,2025-08-28 12:21:00,Other
+4521c134,8,paid to siddhi bramhankar,35.0,2025-08-26 13:38:00,Gifts
+d06d711c,8,paid to mahadev xerox,5.0,2025-08-25 12:42:00,Other
+8d9213c5,8,paid to mahadev xerox,3.0,2025-08-23 14:35:00,Other
+7f6ddcd1,8,autopay activation phonepe,2.0,2025-08-22 15:03:00,Other
+a9b94463,8,refund from kukufm,2.0,2025-08-22 15:03:00,Other
+d52bba04,8,paid to prasad snacks,51.0,2025-08-21 17:05:00,Food
+63ea99d7,8,paid to sairatna super market,10.0,2025-08-19 16:41:00,Other
+a15b9b58,8,paid to dhanashri dnyaneshwar kangane,133.0,2025-08-15 11:50:00,Other
+1ef94a22,8,paid to sairatna super market,10.0,2025-08-11 17:18:00,Other
+8a51c424,8,received from omkar dada,400.0,2025-08-09 10:51:00,Other
+8f6d4e2c,8,paid to harshal patil  cr,80.0,2025-08-06 15:12:00,Other
+c11a55ac,8,received from siddhi bramhankar,40.0,2025-08-06 15:12:00,Gifts
+634fdfd9,8,paid to sairatna super market,10.0,2025-08-01 10:33:00,Other
+7aad695c,8,paid to miss priyanshi sharadrao magar,7.0,2025-07-31 17:50:00,Other
+1915615f,8,paid to samrudhi pravin pawar,27.0,2025-07-31 17:49:00,Other
+baf765e5,8,paid to ruchira jawale,180.0,2025-07-31 17:33:00,Other
+b4f9d5b5,8,paid to royal baker s,45.0,2025-07-31 17:32:00,Other
+4e7382ae,8,unknown merchant,50.0,2025-07-31 13:15:00,Other
+c8d01fdd,8,received from bhingari,300.0,2025-07-31 13:15:00,Other
+1431fbc8,8,paid to maya nx,590.0,2025-07-26 16:36:00,Other
+61efdea9,8,received from sunil dnyaneshwar jadhav,500.0,2025-07-26 13:15:00,Other
+97c6c34e,8,paid to miss priyanshi sharadrao magar,22.0,2025-07-25 15:25:00,Other
+1d9638ec,8,paid to siddhi bramhankar,20.0,2025-07-25 15:01:00,Gifts
+b5db89a3,8,received from google pay,2.0,2025-07-24 22:09:00,Other
+048bb48e,8,payment to google,2.0,2025-07-24 22:09:00,Other
+214fba29,8,paid to sachin borade kaka,88.0,2025-07-22 14:40:00,Other
+05491993,8,paid to jai mata di,28.0,2025-07-22 14:38:00,Other
+7d0ab6ff,8,received from sachin borade kaka,100.0,2025-07-22 14:37:00,Other
+b033c30d,8,received from siddhi bramhankar,200.0,2025-07-22 14:32:00,Gifts
+08d86a86,8,paid to samrudhi pravin pawar,6.0,2025-07-20 13:45:00,Other
+c04cc81a,8,paid to aditya xerox stationery,8.0,2025-07-19 09:16:00,Transportation
+59b4048f,8,unknown merchant,19.0,2025-07-17 22:18:00,Other
+7681aded,8,paid to rutuja xerox and general stores,10.0,2025-07-16 21:07:00,Shopping
+23a49ff9,8,unknown merchant,19.0,2025-07-14 21:50:00,Other
+ba6f10ee,8,paid to jai mata di,5.0,2025-07-11 12:42:00,Other
+7a32c838,8,paid to nikita sunil jadhav,400.0,2025-07-10 13:01:00,Other
+04e721b7,8,received from miss priyanshi sharadrao magar,75.0,2025-07-10 12:58:00,Other
+92d62019,8,unknown merchant,19.0,2025-07-06 21:06:00,Other
+e0542374,8,paid to laxmi general stores,21.0,2025-07-04 13:11:00,Shopping
+2041d755,8,paid to anita ashish agnihotri,40.0,2025-07-03 10:12:00,Other
+0fccfc4f,8,unknown merchant,19.0,2025-07-01 20:26:00,Other
+0e1195a0,8,paid to samrudhi pravin pawar,70.0,2025-06-30 16:44:00,Other
+b89bbb8b,8,paid to anita ashish agnihotri,39.0,2025-06-30 12:42:00,Other
+42bf8881,8,paid to k k wagh education society,237.0,2025-06-30 11:29:00,Education
+c338f99a,8,paid to k k wagh education society,15225.0,2025-06-30 11:25:00,Education
+73e1f5ee,8,received from sunil dnyaneshwar jadhav,16000.0,2025-06-30 11:21:00,Other
+2c5ce2c9,8,paid to prishika pinkesh khandelwal,40.0,2025-06-22 21:02:00,Other
+4b6e74b1,8,paid to utkarsha bhimrao bhadane,130.0,2025-06-20 22:12:00,Other
+7d1e4354,8,paid to dhanashri dnyaneshwar kangane,160.0,2025-06-20 21:11:00,Other
+d60d6e47,8,unknown merchant,400.0,2025-06-20 20:55:00,Other
+43aa259f,8,unknown merchant,19.0,2025-06-18 16:20:00,Other
+561516d5,8,unknown merchant,19.0,2025-06-16 19:25:00,Other
+52d37280,8,unknown merchant,19.0,2025-06-15 02:07:00,Other
+8414e950,8,unknown merchant,19.0,2025-06-14 18:17:00,Other
+977ba279,8,unknown merchant,19.0,2025-06-13 14:46:00,Other
+e7b38e81,8,unknown merchant,29.0,2025-06-12 11:26:00,Other
+30c591af,8,paid to sham mama,500.0,2025-06-10 18:43:00,Other
+70b76696,8,paid to sham mama,200.0,2025-06-10 18:22:00,Other
+079ea9a1,8,paid to anand cloth stores,300.0,2025-06-10 15:57:00,Shopping
+094230fa,8,paid to anand cloth stores,2000.0,2025-06-10 15:56:00,Shopping
+8f8e20e0,8,received from sham mama,1000.0,2025-06-10 14:09:00,Other
+59588422,8,received from sham mama,2000.0,2025-06-10 14:08:00,Other
+b4d61717,8,unknown merchant,19.0,2025-06-07 16:18:00,Other
+43e9b830,8,paid to sairatna super market,40.0,2025-05-25 16:59:00,Other
+fd6eee9f,8,paid to aditya xerox stationery,10.0,2025-05-22 16:49:00,Transportation
+fa71a07e,8,unknown merchant,19.0,2025-05-18 20:24:00,Other
+24fa4344,8,paid to shital medical and general store,10.0,2025-05-17 18:09:00,Shopping
+e2abebc1,8,paid to sai bhujiya kon and chat bhandar,50.0,2025-05-17 18:02:00,Other
+2a01e8ae,8,unknown merchant,29.0,2025-05-15 14:24:00,Other
+82e82286,8,paid to samrudhi pravin pawar,6.0,2025-05-09 14:23:00,Other
+b4bd4bae,8,paid to samrudhi pravin pawar,94.0,2025-05-09 14:18:00,Other
+d9241d3e,8,autopay activation phonepe,2.0,2025-04-29 18:09:00,Other
+a085f386,8,refund from kukufm,2.0,2025-04-29 18:09:00,Other
+d68ab212,8,paid to ankush nandu jadhav,30.0,2025-04-26 17:12:00,Other
+350e11a8,8,paid to jai mata di,33.0,2025-04-26 12:57:00,Other
+cf301aa8,8,received from sunil dnyaneshwar jadhav,500.0,2025-04-26 12:39:00,Other
+8868a415,8,received from siddhi bramhankar,5.0,2025-04-25 16:11:00,Gifts
+d994fe0b,8,received from siddhi bramhankar,15.0,2025-04-25 16:09:00,Gifts
+25b063ad,8,paid to shri varada tea and snacks,65.0,2025-04-25 16:09:00,Food
+a581da9e,8,received from radhika vinod kakad,20.0,2025-04-25 11:56:00,Other
+b01089f7,8,paid to anita ashish agnihotri,35.0,2025-04-25 10:48:00,Other
+c0fbea85,8,paid to jai mata di,22.0,2025-04-24 15:30:00,Other
+cb7df814,8,paid to jai mata di,25.0,2025-04-24 12:49:00,Other
+93083ef9,8,paid to moon light resto,80.0,2025-04-23 16:27:00,Other
+5c004ea9,8,unknown merchant,19.0,2025-04-22 19:20:00,Other
+1c40ab49,8,paid to jai mata di,18.0,2025-04-21 10:34:00,Other
+c2bd5baa,8,paid to anita ashish agnihotri,2.0,2025-04-19 10:43:00,Other
+35271715,8,paid to sai dabeli and sandwitch center,40.0,2025-04-18 19:10:00,Other
+4e6cde84,8,received from google pay,2.0,2025-04-17 22:08:00,Other
+77147df4,8,received from google pay,2.0,2025-04-17 15:56:00,Other
+95d07566,8,paid to karmveer amruttulya,42.0,2025-04-16 16:52:00,Other
+02f92cb1,8,paid to jai mata di,3.0,2025-04-16 10:27:00,Other
+289f0e14,8,unknown merchant,19.0,2025-04-15 20:30:00,Other
+fcd5f57c,8,paid to suresh issardas chandnani,90.0,2025-04-15 15:38:00,Other
+5f81740f,8,unknown merchant,26.0,2025-04-14 12:14:00,Other
+4008c55e,8,paid to ankush nandu jadhav,30.0,2025-04-11 15:36:00,Other
+e435b05f,8,payment to google,2.0,2025-04-10 22:08:00,Other
+7d1a6358,8,payment to google,2.0,2025-04-10 15:56:00,Other
+ae629f2e,8,unknown merchant,29.0,2025-04-10 13:32:00,Other
+1995d746,8,unknown merchant,23.0,2025-04-09 19:36:00,Other
+b48d20bc,8,paid to shri varada tea and snacks,40.0,2025-04-09 15:20:00,Food
+2aee4fe6,8,received from priyanshi sharadrao magar,20.0,2025-04-09 15:20:00,Other
+36abb62b,8,received from sankalp kulkarni,23.0,2025-04-09 14:14:00,Other
+7e183654,8,received from siddhi bramhankar,25.0,2025-04-09 14:00:00,Gifts
+16df5ced,8,received from atharva gadekar,23.0,2025-04-09 13:52:00,Other
+2d2ee1b9,8,received from aditya deolalikar,23.0,2025-04-09 13:40:00,Transportation
+a24e3721,8,paid to moon light resto,220.0,2025-04-08 16:13:00,Other
+96fa67e0,8,received from atharva karpe,65.0,2025-04-08 16:12:00,Other
+18608971,8,paid to miss priyanshi sharadrao magar,10.0,2025-04-07 16:29:00,Other
+5d61a5d4,8,paid to zomato ltd,295.0,2025-04-06 16:12:00,Food
+00f1798a,8,paid to nikita sunil jadhav,1000.0,2025-04-05 23:49:00,Other
+b6c1bd66,8,received from harshal patil  cr,23.0,2025-04-05 20:59:00,Other
+c74139d9,8,received from siddhi bramhankar,12.0,2025-04-05 14:56:00,Gifts
+81ceca39,8,received from priyanshi sharadrao magar,22.0,2025-04-05 14:56:00,Other
+e0bed181,8,paid to sweet craving bakery,200.0,2025-04-05 14:33:00,Food
+1a0f3ecb,8,received from radhika vinod kakad,100.0,2025-04-02 13:04:00,Other
+539814fc,8,paid to rutuja xerox and general stores,5.0,2025-04-01 21:38:00,Shopping
+659755f1,8,paid to shri varada tea and snacks,40.0,2025-04-01 15:22:00,Food
+364230b5,8,paid to shital medical and general store,35.0,2025-04-01 10:17:00,Shopping
+e70a1a8e,8,paid to moon light resto,80.0,2025-03-28 17:42:00,Other
+735aee3c,8,paid to bhingari,1000.0,2025-03-27 17:32:00,Other
+336aaa8a,8,received from sankalp kulkarni,25.0,2025-03-26 22:19:00,Other
+6dbcc841,8,received from harshal patil  cr,25.0,2025-03-26 22:19:00,Other
+f8d82af3,8,paid to miss priyanshi sharadrao magar,25.0,2025-03-26 17:15:00,Other
+ad313b9f,8,paid to sweet craving bakery,100.0,2025-03-26 16:27:00,Food
+cfa9221e,8,paid to pappa,60000.0,2025-03-26 16:16:00,Other
+0076b1fa,8,received from miss priyanshi sharadrao magar,43.0,2025-03-26 10:52:00,Other
+054fc018,8,paid to ankush nandu jadhav,10.0,2025-03-25 16:22:00,Other
+6cdb7adb,8,paid to shri varada tea and snacks,40.0,2025-03-25 16:05:00,Food
+2bb27bea,8,paid to bhingari,1000.0,2025-03-24 20:21:00,Other
+c6278d50,8,unknown merchant,60.0,2025-03-23 19:41:00,Other
+1093d98d,8,paid to aditya deolalikar,60.0,2025-03-23 19:41:00,Transportation
+a571d258,8,paid to pankaj marathe,6.0,2025-03-23 19:36:00,Other
+b66f5cee,8,paid to aditya deolalikar,30.0,2025-03-23 19:27:00,Transportation
+c2881549,8,unknown merchant,60.0,2025-03-23 19:24:00,Other
+6467713d,8,received from samrudhi pravin pawar,145.0,2025-03-23 18:26:00,Other
+38dc7c2f,8,received from srushti ahire,30.0,2025-03-23 18:25:00,Other
+553e116b,8,paid to pancham puriwal,105.0,2025-03-23 13:39:00,Other
+f5a77cf9,8,paid to harsh  agnani,30.0,2025-03-23 13:11:00,Other
+b424f83f,8,unknown merchant,60.0,2025-03-23 11:12:00,Other
+978c3415,8,paid to atharva sandeep gadekar,50.0,2025-03-23 11:11:00,Other
+c6cbf221,8,unknown merchant,20.0,2025-03-23 10:25:00,Other
+e4f4a1f9,8,paid to atharva sandeep gadekar,120.0,2025-03-23 10:25:00,Other
+8442bd34,8,received from srushti ahire,20.0,2025-03-23 10:25:00,Other
+c53d9b23,8,paid to atharva gadekar,75.0,2025-03-23 09:01:00,Other
+227dc792,8,paid to sankalp ravindra  kulkarni,50.0,2025-03-23 09:00:00,Other
+5a24e276,8,paid to tejas sonawane,30.0,2025-03-23 01:01:00,Other
+42dc9370,8,unknown merchant,50.0,2025-03-23 00:55:00,Other
+dc44b8e6,8,unknown merchant,320.0,2025-03-23 00:54:00,Other
+73467f01,8,paid to aaftab aalam,780.0,2025-03-23 00:53:00,Other
+94c4bc1a,8,received from samrudhi pravin pawar,335.0,2025-03-23 00:52:00,Other
+e3a5c2ec,8,unknown merchant,500.0,2025-03-22 23:04:00,Other
+2f2fa9f6,8,received from srushti ahire,10.0,2025-03-22 21:39:00,Other
+f853a3ac,8,received from srushti ahire,15.0,2025-03-22 20:04:00,Other
+e896e8b0,8,received from sunil dnyaneshwar jadhav,500.0,2025-03-22 16:10:00,Other
+9797fc33,8,received from harshal patil  cr,20.0,2025-03-22 13:36:00,Other
+709f8547,8,received from srushti ahire,13.0,2025-03-22 13:35:00,Other
+e18270bb,8,received from sankalp kulkarni,20.0,2025-03-22 13:34:00,Other
+1c74158c,8,received from atharva gadekar,20.0,2025-03-22 13:25:00,Other
+d3fe69c6,8,paid to mes canteen account,120.0,2025-03-22 13:23:00,Other
+399120d4,8,received from bhingari,40.0,2025-03-20 10:26:00,Other
+fdd1bb67,8,paid to bhingari,40.0,2025-03-20 10:25:00,Other
+b472a93a,8,unknown merchant,26.0,2025-03-20 10:22:00,Other
+bdb3a711,8,received from akshada ravi pawar,26.0,2025-03-20 10:21:00,Other
+78bd734d,8,paid to irctc uts,100.0,2025-03-20 10:04:00,Other
+b3f876b9,8,received from bhingari,1200.0,2025-03-20 08:51:00,Other
+b185dce8,8,paid to swami colddrink and genaral stores,10.0,2025-03-19 19:12:00,Shopping
+91b0a2cd,8,paid to ankush nandu jadhav,20.0,2025-03-18 14:53:00,Other
+6ca2a3ee,8,paid to kapil sayaram ranmale,23.0,2025-03-18 10:16:00,Other
+2c3760d9,8,paid to om patil,10.0,2025-03-18 10:09:00,Other
+0e964110,8,received from mr uday pragnesh shah,107.0,2025-03-18 08:47:00,Other
+3b837b98,8,paid to k k wagh education society,1600.0,2025-03-17 22:43:00,Education
+1771b92e,8,received from sunil dnyaneshwar jadhav,300.0,2025-03-17 10:27:00,Other
+1d536027,8,paid to shital medical and general store,209.0,2025-03-17 10:23:00,Shopping
+ae85f310,8,paid to rutuja xerox and general stores,20.0,2025-03-16 19:27:00,Shopping
+8b00caa7,8,paid to rutuja xerox and general stores,25.0,2025-03-15 18:50:00,Shopping
+38de356f,8,received from pushpa kaku,60.0,2025-03-13 16:30:00,Other
+e062d301,8,paid to navrang sweet,50.0,2025-03-13 15:50:00,Other
+3ccc8f80,8,paid to kapil sayaram ranmale,60.0,2025-03-13 15:35:00,Other
+96303cc3,8,paid to ankush nandu jadhav,30.0,2025-03-11 14:25:00,Other
+f5baca73,8,received from samrudhi pravin pawar,10.0,2025-03-11 14:21:00,Other
+a9168ce8,8,received from sunil dnyaneshwar jadhav,1600.0,2025-03-11 10:13:00,Other
+7bf47c18,8,paid to pankaj marathe,10.0,2025-03-10 21:08:00,Other
+3756563f,8,received from samrudhi pravin pawar,100.0,2025-03-10 21:07:00,Other
+ca92c6d6,8,paid to pankaj marathe,102.0,2025-03-10 20:38:00,Other
+cf13e059,8,paid to tejas sonawane,50.0,2025-03-10 15:15:00,Other
+f7853a60,8,received from samrudhi pravin pawar,50.0,2025-03-10 15:15:00,Other
+8d01d012,8,unknown merchant,11.0,2025-03-09 22:36:00,Other
+1d1a037d,8,paid to pushpa kaku,350.0,2025-03-08 22:54:00,Other
+dfdc3537,8,unknown merchant,19.0,2025-03-08 22:30:00,Other
+7a78d77e,8,paid to rutuja xerox and general stores,6.0,2025-03-08 21:27:00,Shopping
+88590915,8,paid to moon light resto,100.0,2025-03-08 16:46:00,Other
+89abf07d,8,received from om vitthal patil,50.0,2025-03-07 20:11:00,Other
+65f61bd7,8,received from sachin borade kaka,500.0,2025-03-07 19:15:00,Other
+d20ad2f9,8,paid to ankush nandu jadhav,10.0,2025-03-07 16:47:00,Other
+8a59fc9f,8,paid to tejas sonawane,120.0,2025-03-07 16:25:00,Other
+b5dc2647,8,received from atharva karpe,30.0,2025-03-07 16:05:00,Other
+e74c43bb,8,paid to rani,1500.0,2025-03-07 10:25:00,Other
+545d316a,8,paid to aditya deolalikar,14.0,2025-03-07 08:55:00,Transportation
+05c2d578,8,received from samrudhi pravin pawar,2.0,2025-03-07 08:54:00,Other
+2c41e62b,8,paid to samrudhi pravin pawar,500.0,2025-03-06 21:25:00,Other
+d850c0de,8,received from sunil dnyaneshwar jadhav,500.0,2025-03-06 21:04:00,Other
+a925b955,8,received from aryan suryavanshi  junior,50.0,2025-03-06 18:55:00,Other
+facab367,8,paid to lalit dada,1000.0,2025-03-05 20:25:00,Other
+618ee171,8,unknown merchant,19.0,2025-03-05 19:52:00,Other
+01d6260e,8,unknown merchant,1500.0,2025-03-05 17:30:00,Other
+23ce9528,8,received from ritesh lokhande,65.0,2025-03-05 17:13:00,Other
+776d997b,8,paid to omkar kiran rahatal,256.0,2025-03-05 17:09:00,Other
+f91fc166,8,received from samrudhi pravin pawar,65.0,2025-03-05 17:08:00,Other
+f2abea98,8,received from atharva karpe,65.0,2025-03-05 16:32:00,Other
+e04a795c,8,received from lalit dada,1000.0,2025-03-05 15:30:00,Other
+1ac90dbb,8,paid to peruchi baag,100.0,2025-03-04 13:41:00,Other
+9f5aba1f,8,received from sunil dnyaneshwar jadhav,500.0,2025-03-03 14:31:00,Other
+ac490c63,8,paid to om patil,10.0,2025-03-01 19:04:00,Other
+58536f6a,8,received from om vitthal patil,30.0,2025-03-01 17:36:00,Other
+8d820e53,8,paid to omkar kiran rahatal,30.0,2025-03-01 15:57:00,Other
+bd825411,8,paid to rahul rajesh kadeliya,7.0,2025-03-01 12:30:00,Other
+ed74972e,8,paid to rahul rajesh kadeliya,90.0,2025-03-01 12:29:00,Other
+b80900c8,8,paid to mr uday pragnesh shah,150.0,2025-03-01 10:52:00,Other
+d7c64b61,8,received from samrudhi pravin pawar,150.0,2025-03-01 10:43:00,Other
+1d2abf45,8,paid to mr uday pragnesh shah,150.0,2025-02-28 19:57:00,Other
+65053d07,8,received from atharva gadekar,150.0,2025-02-28 19:53:00,Other
+d601d328,8,unknown merchant,11.0,2025-02-26 21:56:00,Other
+46137362,8,unknown merchant,19.0,2025-02-25 21:08:00,Other
+c01b8bb9,8,paid to bhingari,1200.0,2025-02-25 21:02:00,Other
+598d0bd8,8,received from samrudhi pravin pawar,559.0,2025-02-25 20:54:00,Other
+63fa3710,8,unknown merchant,19.0,2025-02-24 21:16:00,Other
+9aad25d0,8,paid to starlin daniel nadar,30.0,2025-02-22 17:30:00,Other
+0f9f2713,8,paid to moon light resto,160.0,2025-02-22 16:41:00,Other
+7ec9ca17,8,received from sunil dnyaneshwar jadhav,200.0,2025-02-22 16:28:00,Other
+55d24375,8,paid to ankush nandu jadhav,20.0,2025-02-20 15:28:00,Other
+bb1215bd,8,paid to shital medical and general store,3.0,2025-02-18 18:02:00,Shopping
+74a31f46,8,paid to karmveer amruttulya,36.0,2025-02-18 17:29:00,Other
+f57a86f6,8,received from pushpa kaku,50.0,2025-02-18 14:03:00,Other
+0b967a26,8,paid to ankush nandu jadhav,20.0,2025-02-17 15:28:00,Other
+56221d3d,8,paid to rutuja xerox and general stores,2.0,2025-02-16 08:28:00,Shopping
+f3542631,8,paid to laxmi general stores,35.0,2025-02-13 13:04:00,Shopping
+46141951,8,paid to ankush nandu jadhav,35.0,2025-02-12 15:56:00,Other
+7cebd54b,8,paid to mc donalds,69.0,2025-02-11 16:00:00,Other
+de6693a4,8,paid to ankush nandu jadhav,30.0,2025-02-10 15:17:00,Other
+4a251d9d,8,paid to pappa,7000.0,2025-02-09 20:36:00,Other
+e3102ea6,8,paid to ritesh lokhande,20.0,2025-02-08 15:41:00,Other
+ff1b8d97,8,paid to jai mata di,20.0,2025-02-08 13:24:00,Other
+9bbddd03,8,received from miss priyanshi sharadrao magar,50.0,2025-02-07 11:02:00,Other
+e9459e73,8,paid to abhishek jabarsing yadav,60.0,2025-02-06 15:56:00,Other
+b164c4a5,8,paid to kapil sayaram ranmale,2.0,2025-02-05 10:08:00,Other
+1e13b4ca,8,paid to omkar kiran rahatal,98.0,2025-02-04 17:08:00,Other
+04b8c13f,8,paid to sneha tambe,300.0,2025-02-03 17:36:00,Other
+cced1518,8,paid to tejas chandrabhan sonawane,120.0,2025-01-29 15:28:00,Other
+209f427a,8,paid to ankush nandu jadhav,20.0,2025-01-27 15:59:00,Other
+ac74b58e,8,paid to madhura jadhav parlour,30.0,2025-01-25 20:31:00,Other
+83eeb4b8,8,received from priyank ravikiran phulpagar,40.0,2025-01-25 14:51:00,Other
+405b9878,8,received from siddhi bramhankar,40.0,2025-01-25 14:47:00,Gifts
+dcce8bd2,8,paid to shri varada tea and snacks,130.0,2025-01-25 14:44:00,Food
+c5f041b2,8,paid to shital medical and general store,14.0,2025-01-24 18:18:00,Shopping
+cfe24404,8,paid to navrang sweet,80.0,2025-01-24 17:59:00,Other
+134709fe,8,received from sharad rangarao  magar,250.0,2025-01-24 15:19:00,Other
+e3c4c30b,8,paid to noori foot wear,700.0,2025-01-24 15:16:00,Other
+8c427f83,8,paid to shri swami samarth raswanti gruh,60.0,2025-01-24 14:08:00,Other
+0c29109d,8,received from bhingari,350.0,2025-01-24 13:54:00,Other
+5df3e2bd,8,paid to pallavi cosmetics and jewellery,80.0,2025-01-24 13:09:00,Personal Care
+7656c2f4,8,received from siddhi bramhankar,80.0,2025-01-24 13:06:00,Gifts
+1af6b6cb,8,received from sunil dnyaneshwar jadhav,200.0,2025-01-24 11:46:00,Other
+e03391f4,8,received from neha aher,40.0,2025-01-24 09:22:00,Other
+0cb9352f,8,received from ritesh lokhande,20.0,2025-01-22 17:14:00,Other
+2ca680af,8,paid to shri varada tea and snacks,80.0,2025-01-22 16:48:00,Food
+20d84ca1,8,paid to jai mata di,37.0,2025-01-21 12:55:00,Other
+32fd663e,8,paid to shri varada tea and snacks,40.0,2025-01-20 16:52:00,Food
+1de74595,8,received from atharva gadekar,40.0,2025-01-20 16:52:00,Other
+af4c1d6d,8,received from atharva gadekar,20.0,2025-01-20 16:51:00,Other
+09b20d01,8,paid to shri varada tea and snacks,240.0,2025-01-20 16:51:00,Food
+af772a64,8,received from harshal patil  cr,100.0,2025-01-20 16:49:00,Other
+c9ee4062,8,received from pankaj gopal marathe,40.0,2025-01-20 16:48:00,Other
+6aba7726,8,paid to pushpa kaku,50.0,2025-01-19 20:23:00,Other
+17e7ab2c,8,paid to karmveer amruttulya,20.0,2025-01-19 18:36:00,Other
+dfea503d,8,paid to moon light resto,260.0,2025-01-15 16:19:00,Other
+99c69b2c,8,received from atharva karpe,50.0,2025-01-15 16:18:00,Other
+a8f4388a,8,received from siddhi bramhankar,200.0,2025-01-15 14:04:00,Gifts
+5acaad65,8,paid to moon light resto,200.0,2025-01-14 17:58:00,Other
+61104bf2,8,received from sunil dnyaneshwar jadhav,500.0,2025-01-13 21:38:00,Other
+25f7ad5c,8,unknown merchant,19.0,2025-01-12 14:36:00,Other
+772f2095,8,paid to siddhi bramhankar,130.0,2025-01-10 16:22:00,Gifts
+d3d7867c,8,paid to shri varada tea and snacks,40.0,2025-01-09 15:43:00,Food
+1d010ec8,8,paid to sneha tambe,144.0,2025-01-06 17:45:00,Other
+c73ad3e5,8,paid to sahil ashok niphade,18.0,2025-01-05 19:13:00,Other
+189891a7,8,paid to shri varada tea and snacks,20.0,2025-01-04 15:17:00,Food
+f2b4fd09,8,paid to shri varada tea and snacks,40.0,2025-01-04 15:08:00,Food
+c5453c49,8,received from sunil dnyaneshwar jadhav,200.0,2025-01-04 12:36:00,Other
+fb0e5843,8,paid to siddhi bramhankar,40.0,2025-01-02 16:31:00,Gifts
+00b98ee0,8,received from sunil dnyaneshwar jadhav,1180.0,2024-12-28 14:30:00,Other
+d6f8bb89,8,paid to sahil ashok niphade,1.0,2024-12-25 17:08:00,Other
+efc2cb15,8,paid to sahil ashok niphade,149.0,2024-12-25 17:04:00,Other
+83975508,8,unknown merchant,802.0,2024-12-21 11:24:00,Other
+5562e3fa,8,received from pratik sanjay jadhav,799.0,2024-12-21 11:23:00,Other
+4e48f970,8,paid to parashant manoharpant wadkar,20.0,2024-12-20 15:06:00,Other
+19504bba,8,paid to guru ganesh super market,10.0,2024-12-09 09:51:00,Other
+d898c10c,8,paid to samrudhi pravin pawar,26.0,2024-12-05 13:21:00,Other
+374fcf53,8,received from atharva karpe,94.0,2024-12-03 21:43:00,Other
+7a3408fe,8,paid to avenue supermarts ltd,1960.0,2024-11-29 12:55:00,Other
+f3b0a42d,8,received from sunil dnyaneshwar jadhav,2000.0,2024-11-29 12:28:00,Other
+8fe0fe7b,8,received from ritesh lokhande,94.0,2024-11-28 23:30:00,Other
+0bc6d8aa,8,paid to sky light cafe,350.0,2024-11-28 18:59:00,Food
+58175bb3,8,received from bhingari,147.0,2024-11-26 18:11:00,Other
+63402dba,8,received from miss priyanshi sharadrao magar,10.0,2024-11-26 17:47:00,Other
+1a3055cd,8,paid to karmveer amruttulya,20.0,2024-11-26 17:26:00,Other
+57739397,8,unknown merchant,29.0,2024-11-24 12:41:00,Other
+f629c583,8,paid to sai bhujiya kon and chat bhandar,60.0,2024-11-23 17:46:00,Other
+b18d88e3,8,received from miss priyanshi sharadrao magar,22.0,2024-11-19 17:59:00,Other
+8cf0447d,8,received from samrudhi pravin pawar,67.0,2024-11-19 15:01:00,Other
+08c31132,8,paid to karmveer amruttulya,54.0,2024-11-18 17:44:00,Other
+f741ab13,8,received from miss priyanshi sharadrao magar,163.0,2024-11-17 18:12:00,Other
+423e5eb6,8,paid to shital medical and general store,147.0,2024-11-16 18:41:00,Shopping
+2e944228,8,paid to shital medical and general store,22.0,2024-11-15 19:01:00,Shopping
+3cba44f1,8,paid to shital medical and general store,4.0,2024-11-13 21:42:00,Shopping
+2719dcab,8,paid to royal bakers and swe,90.0,2024-11-13 16:25:00,Other
+15f6cdef,8,received from yash anil mali,38.0,2024-11-12 18:24:00,Other
+54304292,8,received from samrudhi pravin pawar,130.0,2024-11-12 15:57:00,Other
+718a5b7a,8,paid to karmveer amruttulya,60.0,2024-11-12 15:56:00,Other
+a2e49ace,8,received from miss priyanshi sharadrao magar,20.0,2024-11-12 15:56:00,Other
+0e96ea9f,8,unknown merchant,29.0,2024-11-07 21:59:00,Other
+b837141b,8,paid to panchakrushna kirana,10.0,2024-11-07 18:54:00,Other
+da7e2bd2,8,paid to sai dabeli and sandwitch center,40.0,2024-11-07 18:37:00,Other
+47f5d2d4,8,paid to somnath deoram kangane,20.0,2024-11-06 16:52:00,Other
+366484cd,8,paid to suresh issardas chandnani,170.0,2024-11-06 16:39:00,Other
+31aa7d39,8,received from sunil dnyaneshwar jadhav,500.0,2024-11-06 14:46:00,Other
+46bfcda0,8,paid to jai mata di,80.0,2024-11-06 14:40:00,Other
+daf87e04,8,paid to kapil sayaram ranmale,54.0,2024-11-06 10:45:00,Other
+e7267b07,8,received from samrudhi pravin pawar,119.0,2024-11-06 10:40:00,Other
+ab17b6d9,8,received from yash mali,21.0,2024-11-05 22:00:00,Other
+2538ac8a,8,paid to suresh issardas chandnani,40.0,2024-11-05 14:48:00,Other
+7e341415,8,paid to suresh issardas chandnani,260.0,2024-11-05 14:23:00,Other
+504bb8dc,8,received from atharva karpe,170.0,2024-11-05 14:22:00,Other
+f67cbab4,8,paid to akshay ashok sarode,10.0,2024-10-27 14:52:00,Food
+ff9a5eeb,8,paid to rutuja xerox and general stores,5.0,2024-10-27 07:57:00,Shopping
+d539e5a8,8,paid to panchakrushna kirana,2.0,2024-10-25 21:49:00,Other
+5018db77,8,paid to sankalp kulkarni,60.0,2024-10-25 16:58:00,Other
+d8c32610,8,paid to jai mata di,84.0,2024-10-25 10:30:00,Other
+f2fff115,8,paid to kapil sayaram ranmale,48.0,2024-10-24 14:37:00,Other
+28a1688c,8,paid to shri varada tea and snacks,60.0,2024-10-23 16:51:00,Food
+b43ff902,8,unknown merchant,29.0,2024-10-22 21:49:00,Other
+e1a27c06,8,received from samrudhi pravin pawar,626.0,2024-10-20 16:04:00,Other
+2fc77e8e,8,paid to samrudhi pravin pawar,100.0,2024-10-20 15:16:00,Other
+1ddb9d7f,8,paid to samrudhi pravin pawar,500.0,2024-10-20 15:14:00,Other
+03c6f760,8,paid to jai mata di,12.0,2024-10-17 10:35:00,Other
+2457ada2,8,paid to k k wagh education society,1600.0,2024-10-16 19:25:00,Education
+17030e02,8,paid to moon light resto,79.0,2024-10-14 17:48:00,Other
+9fc5b167,8,paid to kapil sayaram ranmale,5.0,2024-10-14 17:14:00,Other
+5c5ddd3b,8,received from sunil dnyaneshwar jadhav,1800.0,2024-10-13 18:27:00,Other
+acd096de,8,paid to golden street cafe,360.0,2024-10-10 17:23:00,Food
+46daeebf,8,received from sankalp kulkarni,160.0,2024-10-10 16:45:00,Other
+5aa1a28f,8,received from samrudhi pravin pawar,167.0,2024-10-10 16:42:00,Other
+fdfc3320,8,paid to atharva tushar jadhav,200.0,2024-10-08 23:13:00,Other
+de36fe44,8,paid to shital medical and general store,2.0,2024-10-08 18:19:00,Shopping
+5843b963,8,paid to manoj prakash ahire,25.0,2024-10-08 18:05:00,Other
+6a331cc2,8,paid to samrudhi pravin pawar,29.0,2024-10-05 22:46:00,Other
+8a9420e1,8,received from miss priyanshi sharadrao magar,15.0,2024-10-03 20:02:00,Other
+081b9366,8,paid to suresh issardas chandnani,80.0,2024-10-03 14:38:00,Other
+0f3e1019,8,paid to shri varada tea and snacks,40.0,2024-09-30 17:29:00,Food
+74d3548d,8,received from bhingari,200.0,2024-09-29 19:13:00,Other
+06cf2c98,8,paid to jayashri bhaskar patil,120.0,2024-09-29 15:19:00,Other
+fbd1b027,8,paid to rock n roll,60.0,2024-09-29 14:25:00,Other
+953c4743,8,paid to rutuja xerox and general stores,2.0,2024-09-28 21:31:00,Shopping
+2d318461,8,paid to bunty suresh hariyani,100.0,2024-09-27 17:29:00,Other
+d78c7ed2,8,received from sunil dnyaneshwar jadhav,200.0,2024-09-27 15:33:00,Other
+74e6167b,8,paid to kapil sayaram ranmale,28.0,2024-09-26 10:34:00,Other
+5780101d,8,unknown merchant,900.0,2024-09-25 19:05:00,Other
+6221596d,8,received from samrudhi pravin pawar,292.0,2024-09-25 11:54:00,Other
+9f46c546,8,paid to shri varada tea and snacks,50.0,2024-09-24 17:13:00,Food
+c1052d83,8,received from sunil dnyaneshwar jadhav,1000.0,2024-09-24 10:12:00,Other
+9a383913,8,paid to shital medical and general store,2.0,2024-09-23 17:49:00,Shopping
+c8c1269f,8,paid to shri varada tea and snacks,55.0,2024-09-19 17:11:00,Food
+96af47fa,8,unknown merchant,29.0,2024-09-16 14:07:00,Other
+38670521,8,received from miss priyanshi sharadrao magar,56.0,2024-09-15 22:57:00,Other
+5c1c6b37,8,paid to shital medical and general store,4.0,2024-09-13 17:53:00,Shopping
+65fa209d,8,paid to moon light resto,149.0,2024-09-13 17:01:00,Other
+4b15fb60,8,paid to navrang sweet,40.0,2024-09-12 16:05:00,Other
+433251df,8,paid to navrang sweet,30.0,2024-09-12 15:56:00,Other
+d1c892a1,8,paid to kapil sayaram ranmale,10.0,2024-09-12 15:31:00,Other
+4dc71db2,8,received from nandini chaudhari,40.0,2024-09-11 19:19:00,Personal Care
+422642ff,8,paid to sahyadri amrutulya,110.0,2024-09-10 16:16:00,Other
+35bd4c71,8,received from miss priyanshi sharadrao magar,30.0,2024-09-07 20:34:00,Other
+0ae5632a,8,paid to happy hour cafe and restro,80.0,2024-09-06 16:50:00,Food
+e87d9bb1,8,paid to mahesh parashram khandode,20.0,2024-09-06 08:36:00,Other
+b8387933,8,unknown merchant,29.0,2024-09-05 19:58:00,Other
+f19827e8,8,received from harshal patil  cr,2.0,2024-09-05 17:59:00,Other
+afd14f7e,8,paid to miss priyanshi sharadrao magar,20.0,2024-09-05 14:55:00,Other
+26167816,8,paid to suresh issardas chandnani,160.0,2024-09-05 14:06:00,Other
+c90fa93a,8,paid to friendship restaurant,147.0,2024-09-04 18:08:00,Food
+236d92cc,8,paid to samrudhi pravin pawar,20.0,2024-09-04 16:36:00,Other
+7aaa8471,8,received from padmaj gopal kabra,2.0,2024-09-03 21:34:00,Other
+56889796,8,received from atharva mahesh  kamble,2.0,2024-09-03 20:56:00,Other
+a0a5d5c7,8,paid to prataprao dinkarrao chavan,30.0,2024-09-03 17:09:00,Other

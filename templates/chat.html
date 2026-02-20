@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+
+{% block title %}Project Chatbot{% endblock %}
+
+{% block content %}
+<div class="container py-4" style="max-width: 900px;">
+	<h2 class="mb-3">Ask about this project</h2>
+	<div class="card">
+		<div class="card-body">
+			<div id="messages" style="min-height: 240px; max-height: 420px; overflow-y: auto; background: #f8f9fa; padding: 1rem; border-radius: .25rem;"></div>
+			<div class="input-group mt-3">
+				<input id="question" class="form-control" placeholder="Type your question about the codebase, routes, OCR, etc." />
+				<button id="askBtn" class="btn btn-primary">Ask</button>
+			</div>
+			<div class="form-text mt-2">Uses Groq LLM with a lightweight local TF-IDF retriever. Ensure GROQ_API_KEY is set.</div>
+		</div>
+	</div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+	const messages = document.getElementById('messages');
+	const input = document.getElementById('question');
+	const btn = document.getElementById('askBtn');
+	let history = [];
+
+	function append(role, text){
+		const div = document.createElement('div');
+		div.className = role === 'user' ? 'mb-2' : 'mb-3';
+		div.innerHTML = `<strong>${role === 'user' ? 'You' : 'Bot'}:</strong> ${text.replace(/\n/g,'<br>')}`;
+		messages.appendChild(div);
+		messages.scrollTop = messages.scrollHeight;
+	}
+
+	async function ask(){
+		const q = input.value.trim();
+		if(!q) return;
+		append('user', q);
+		btn.disabled = true; btn.innerText = 'Thinking...';
+		try{
+			const resp = await fetch('/api/chat', {
+				method:'POST',
+				headers:{'Content-Type':'application/json'},
+				credentials: 'same-origin',
+				body: JSON.stringify({ question: q, history })
+			});
+			if (resp.redirected) {
+				append('assistant', 'You seem to be logged out. Please log in again and retry.');
+				return;
+			}
+			let data;
+			const contentType = resp.headers.get('content-type') || '';
+			if (!resp.ok) {
+				// Try to surface server error details
+				if (contentType.includes('application/json')) {
+					const errJson = await resp.json().catch(()=>({}));
+					const msg = errJson.error || errJson.message || JSON.stringify(errJson) || resp.statusText;
+					append('assistant', `Error ${resp.status}: ${msg}`);
+				} else {
+					const text = await resp.text().catch(()=>resp.statusText);
+					append('assistant', `Error ${resp.status}: ${text}`);
+				}
+				return;
+			}
+			// Happy path
+			data = contentType.includes('application/json') ? await resp.json() : { answer: await resp.text() };
+			if(data.error){
+				append('assistant', 'Error: '+data.error);
+			}else{
+				append('assistant', data.answer || '(no answer)');
+				history.push({role:'user', content:q});
+				history.push({role:'assistant', content: data.answer || ''});
+			}
+		}catch(e){
+			append('assistant', 'Unexpected error: '+ (e && e.message ? e.message : e));
+			append('assistant', 'Tips: Ensure the server is running, you are logged in, and GROQ_API_KEY is set on the server.');
+		}
+		finally{ btn.disabled = false; btn.innerText = 'Ask'; input.value=''; }
+	}
+
+	btn.addEventListener('click', ask);
+	input.addEventListener('keydown', (e)=>{ if(e.key==='Enter') ask(); });
+</script>
+{% endblock %}

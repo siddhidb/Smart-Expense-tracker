@@ -1,0 +1,199 @@
+{% extends "base.html" %}
+
+{% block title %}{{ document.original_filename }} - Shared Document{% endblock %}
+
+{% block extra_css %}
+<style>
+    .shared-container {
+        max-width: 800px;
+        margin: 2rem auto;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        padding: 2rem;
+    }
+    
+    .document-preview {
+        width: 100%;
+        min-height: 500px;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        margin: 1.5rem 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #f8f9fa;
+        overflow: hidden;
+    }
+    
+    .document-preview iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+    
+    .document-preview img {
+        max-width: 100%;
+        max-height: 500px;
+        object-fit: contain;
+    }
+    
+    .file-icon-large {
+        font-size: 5rem;
+        color: #6c757d;
+        margin-bottom: 1rem;
+    }
+    
+    .document-info {
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin-top: 1.5rem;
+    }
+    
+    .info-item {
+        margin-bottom: 0.75rem;
+        padding-bottom: 0.75rem;
+        border-bottom: 1px solid #e9ecef;
+    }
+    
+    .info-item:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+    
+    .info-label {
+        font-weight: 600;
+        color: #495057;
+        margin-bottom: 0.25rem;
+    }
+    
+    .info-value {
+        color: #212529;
+    }
+    
+    .owner-badge {
+        background-color: #e8f4fd;
+        color: #0d6efd;
+        padding: 0.25rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.875rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="shared-container">
+    <div class="text-center mb-4">
+        <h2>{{ document.original_filename }}</h2>
+        <p class="text-muted">Shared document</p>
+    </div>
+    
+    <div class="document-preview">
+        {% if document.file_type in ['pdf'] %}
+            <iframe src="{{ url_for('view_document_content', document_id=document.id) }}"></iframe>
+        {% elif document.file_type in ['jpg', 'jpeg', 'png', 'gif'] %}
+            <img src="{{ url_for('view_document_content', document_id=document.id) }}" 
+                 alt="{{ document.original_filename }}" class="img-fluid">
+        {% else %}
+            <div class="text-center p-4">
+                <i class="file-icon-large bi bi-file-earmark"></i>
+                <p class="mt-2">Preview not available for this file type.</p>
+                <a href="{{ url_for('download_document', document_id=document.id) }}" class="btn btn-primary mt-2">
+                    <i class="bi bi-download me-1"></i> Download File
+                </a>
+            </div>
+        {% endif %}
+    </div>
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <a href="{{ url_for('download_document', document_id=document.id) }}" class="btn btn-primary">
+                <i class="bi bi-download me-1"></i> Download
+            </a>
+        </div>
+        <div class="text-muted small">
+            Shared by {{ document.owner.username }}
+        </div>
+    </div>
+    
+    <div class="document-info">
+        <h5 class="mb-3">Document Information</h5>
+        
+        <div class="info-item">
+            <div class="info-label">File Type</div>
+            <div class="info-value">{{ document.file_type|upper }}</div>
+        </div>
+        
+        <div class="info-item">
+            <div class="info-label">File Size</div>
+            <div class="info-value">
+                {% if document.file_size < 1024 %}
+                    {{ document.file_size }} bytes
+                {% elif document.file_size < 1048576 %}
+                    {{ "%.2f"|format(document.file_size / 1024) }} KB
+                {% else %}
+                    {{ "%.2f"|format(document.file_size / 1048576) }} MB
+                {% endif %}
+            </div>
+        </div>
+        
+        {% if document.document_type %}
+        <div class="info-item">
+            <div class="info-label">Document Type</div>
+            <div class="info-value">{{ document.document_type|title }}</div>
+        </div>
+        {% endif %}
+        
+        {% if document.upload_date %}
+        <div class="info-item">
+            <div class="info-label">Uploaded On</div>
+            <div class="info-value">{{ document.upload_date.strftime('%B %d, %Y %I:%M %p') }}</div>
+        </div>
+        {% endif %}
+        
+        {% if document.notes %}
+        <div class="info-item">
+            <div class="info-label">Notes</div>
+            <div class="info-value">{{ document.notes }}</div>
+        </div>
+        {% endif %}
+    </div>
+    
+    <div class="mt-4 text-center text-muted small">
+        <p>This is a shared document. Only people with the link can access it.</p>
+        {% if current_user.is_authenticated and current_user.id == document.user_id %}
+            <div class="mt-2">
+                <a href="{{ url_for('view_document', document_id=document.id) }}" class="btn btn-sm btn-outline-primary">
+                    <i class="bi bi-pencil-square me-1"></i> Manage Document
+                </a>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Disable right-click on document preview
+        const preview = document.querySelector('.document-preview');
+        if (preview) {
+            preview.addEventListener('contextmenu', function(e) {
+                e.preventDefault();
+            });
+        }
+        
+        // Disable text selection on the page
+        document.addEventListener('selectstart', function(e) {
+            if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+                e.preventDefault();
+            }
+        });
+    });
+</script>
+{% endblock %}

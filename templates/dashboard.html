@@ -1,0 +1,212 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - SecureDoc Locker{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>My Documents</h1>
+    <a href="{{ url_for('upload_file') }}" class="btn btn-primary">
+        <i class="bi bi-upload me-2"></i>Upload Document
+    </a>
+</div>
+
+<!-- Statistics Section -->
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card text-center h-100">
+            <div class="card-body">
+                <h5 class="card-title text-muted">Total Documents</h5>
+                <h2 class="card-text">{{ total_documents|default(0) }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center h-100">
+            <div class="card-body">
+                <h5 class="card-title text-muted">Storage Used</h5>
+                <h2 class="card-text">{{ storage_used|default("0.00") }} MB</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center h-100">
+            <div class="card-body">
+                <h5 class="card-title text-muted">Recent Uploads</h5>
+                <h2 class="card-text">{{ recent_uploads|default(0) }}</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center h-100">
+            <div class="card-body">
+                <h5 class="card-title text-muted">Expiring Soon</h5>
+                <h2 class="card-text">{{ expiring_soon|default(0) }}</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% if has_documents %}
+<!-- Pie Charts -->
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <div class="card-header text-center bg-light">
+                <h5>Actual Spending</h5>
+            </div>
+            <div class="card-body d-flex justify-content-center">
+                <canvas id="categoryChart" width="400" height="400"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <div class="card-header text-center bg-light">
+                <h5>Suggested Spending</h5>
+            </div>
+            <div class="card-body d-flex justify-content-center">
+                <canvas id="suggestionChart" width="400" height="400"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+{% else %}
+<div class="text-center py-5 my-5">
+    <i class="bi bi-folder2-open display-1 text-muted"></i>
+    <h4 class="text-muted mt-3">No documents uploaded</h4>
+    <p>Upload documents to see your Actual and Suggested Spending charts.</p>
+    <a href="{{ url_for('upload_file') }}" class="btn btn-primary mt-2">
+        <i class="bi bi-upload me-2"></i>Upload Document
+    </a>
+</div>
+{% endif %}
+
+<!-- Documents Grid -->
+{% if documents %}
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4" id="documentsGrid">
+    {% for document in documents %}
+        {% if document.original_filename not in ['transactions.csv','classified_transactions.csv'] %}
+        <div class="col document-card" 
+             data-filename="{{ document.original_filename|lower }}" 
+             data-filetype="{{ document.file_type|lower }}"
+             data-category="{{ document.category|default('other')|lower }}">
+            <div class="card h-100 document-item">
+                <div class="card-body text-center">
+                    {% if document.file_type in ['pdf'] %}
+                    <i class="bi bi-file-earmark-pdf display-4 text-danger"></i>
+                    {% elif document.file_type in ['jpg', 'jpeg', 'png', 'gif'] %}
+                    <i class="bi bi-file-image display-4 text-success"></i>
+                    {% elif document.file_type in ['doc', 'docx'] %}
+                    <i class="bi bi-file-earmark-word display-4 text-primary"></i>
+                    {% elif document.file_type in ['xls', 'xlsx'] %}
+                    <i class="bi bi-file-earmark-excel display-4 text-success"></i>
+                    {% elif document.file_type in ['txt'] %}
+                    <i class="bi bi-file-text display-4 text-secondary"></i>
+                    {% else %}
+                    <i class="bi bi-file-earmark display-4 text-warning"></i>
+                    {% endif %}
+                    
+                    <h6 class="card-title mt-3 text-truncate" title="{{ document.original_filename }}">
+                        {{ document.original_filename }}
+                    </h6>
+                    <p class="card-text text-muted small">
+                        {{ document.file_type|upper }} file
+                        {% if document.category %}<br>Category: {{ document.category|title }}{% endif %}
+                        {% if document.created_at %}<br>Uploaded: {{ document.created_at.strftime('%Y-%m-%d') }}{% endif %}
+                    </p>
+                </div>
+                <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                    <a href="{{ url_for('download_file', filename=document.original_filename) }}" class="btn btn-sm btn-outline-primary">
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <div class="mx-auto d-flex align-items-center gap-2">
+                        <button type="button" class="btn btn-sm btn-outline-secondary extract-btn" data-filename="{{ document.original_filename }}" title="View Extracted Text">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </button>
+                        <a href="{{ url_for('extracted_page', filename=document.original_filename) }}" class="btn btn-sm btn-link small">Open Extracted Page</a>
+                    </div>
+                    <form method="post" action="{{ url_for('delete_file', filename=document.original_filename) }}" style="display:inline;">
+                        <button type="submit" class="btn btn-sm btn-outline-danger" onclick="return confirm('Delete {{ document.original_filename }}?');">
+                            <i class="bi bi-trash"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="card-body extracted-text-area" style="display:none; white-space:pre-wrap; max-height:160px; overflow:auto; border-top:1px solid #eee;">
+                    <small class="text-muted">Extracted text will appear here after running OCR.</small>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    {% endfor %}
+</div>
+{% else %}
+<div class="text-center py-5 my-5">
+    <i class="bi bi-folder2-open display-1 text-muted"></i>
+    <h4 class="text-muted mt-3">No documents found</h4>
+    <a href="{{ url_for('upload_file') }}" class="btn btn-primary mt-2">
+        <i class="bi bi-upload me-2"></i>Upload Document
+    </a>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block extra_js %}
+{% if has_documents %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+const colors = [
+  '#FF6384','#36A2EB','#FFCE56','#4CAF50','#9C27B0','#FF7043','#26A69A',
+  '#BA68C8','#FFB74D','#4DB6AC','#F06292','#9575CD','#81C784','#FFD54F',
+  '#4FC3F7','#E57373','#7986CB','#A1887F'
+];
+
+// --- Actual Spending Chart ---
+const ctxActual = document.getElementById('categoryChart').getContext('2d');
+let categoryLabels = {{ category_labels|default([])|tojson|safe }};
+let categoryCounts = {{ category_counts|default([])|tojson|safe }};
+if(categoryLabels.length === 0){ categoryLabels = ["No Data"]; categoryCounts = [1]; }
+new Chart(ctxActual, {
+    type: 'pie',
+    data: { labels: categoryLabels, datasets:[{ data: categoryCounts, backgroundColor: colors }] },
+    options: { responsive: true, plugins:{ legend:{ display:true, position:'bottom' }, title:{ display:true, text:'Actual Spending' } } }
+});
+
+// --- Suggested Spending Chart ---
+const ctxSuggested = document.getElementById('suggestionChart').getContext('2d');
+let suggestedData = {{ suggested_spending|default({})|tojson|safe }};
+if(Object.keys(suggestedData).length === 0){ suggestedData = {"No Data":1}; }
+new Chart(ctxSuggested, {
+    type:'pie',
+    data: { labels: Object.keys(suggestedData), datasets:[{ data: Object.values(suggestedData), backgroundColor: colors }] },
+    options: { responsive:true, plugins:{ legend:{ display:true, position:'bottom' }, title:{ display:true, text:'Suggested Spending' } } }
+});
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('.extract-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+            const filename = btn.getAttribute('data-filename');
+            const card = btn.closest('.document-item');
+            const area = card.nextElementSibling && card.nextElementSibling.classList.contains('extracted-text-area') ? card.nextElementSibling : card.querySelector('.extracted-text-area');
+            if (!area) return;
+            area.style.display = 'block';
+            area.innerHTML = '<small class="text-muted">Running OCR...</small>';
+            fetch(`/api/extract/${encodeURIComponent(filename)}`, { method: 'POST' })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        area.innerText = data.text || 'No text extracted.';
+                    } else {
+                        area.innerHTML = `<small class="text-danger">${data.error || 'Extraction failed'}</small>`;
+                    }
+                })
+                .catch(e => {
+                    area.innerHTML = '<small class="text-danger">Unexpected error while extracting.</small>';
+                    console.error(e);
+                });
+        });
+    });
+});
+</script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,26 @@
+{
+    "Receipt_May_1.pdf": {
+        "category": "receipt",
+        "document_type": "receipt"
+    },
+    "G_Receipt.png": {
+        "category": "receipt",
+        "document_type": "receipt"
+    },
+    "Receipt_May_2.pdf": {
+        "category": "receipt",
+        "document_type": "receipt"
+    },
+    "food.png": {
+        "category": "receipt",
+        "document_type": "receipt"
+    },
+    "food_1.png": {
+        "category": "receipt",
+        "document_type": "receipt"
+    },
+    "Receipt_May.pdf": {
+        "category": "receipt",
+        "document_type": "receipt"
+    }
+}

@@ -1,0 +1,131 @@
+Transaction_ID,User_ID,Merchant/Source,Amount,Date/Timestamp,Predicted_Category
+45102ab4,7,received from rucha more,30.0,2025-03-26 15:30:00,Gifts
+68081d40,7,received from siddhi didi,12.0,2025-03-24 10:09:00,Gifts
+d2f9d21b,7,paid to siddhi didi,20.0,2025-03-18 17:59:00,Gifts
+45b5d5d6,7,paid to k k wagh education society,1600.0,2025-03-17 20:06:00,Education
+7cd1ee83,7,paid to,1655.0,2025-03-17 20:03:00,Education
+ba46574e,7,paid to nisha didi kkw,16.0,2025-03-16 20:06:00,Other
+82fa64e2,7,received from siddhi didi,1655.0,2025-03-16 18:38:00,Gifts
+237454e0,7,paid to siddhi didi,20.0,2025-03-16 10:23:00,Gifts
+774d0d8c,7,paid to oceania  kshetrimayum,200.0,2025-03-15 22:46:00,Personal Care
+9ec8adcd,7,paid to nandini,150.0,2025-03-15 14:27:00,Personal Care
+8522d835,7,paid to oceania  kshetrimayum,250.0,2025-03-15 13:58:00,Personal Care
+b90dc720,7,paid to akshay chat centre,20.0,2025-03-13 17:39:00,Food
+84acd5c4,7,unknown merchant,252.0,2025-03-12 17:56:00,Other
+256e3473,7,paid to ankush nandu jadhav,30.0,2025-03-12 12:32:00,Personal Care
+681f62ea,7,paid to devashri jr,35.0,2025-03-10 22:14:00,Other
+7e4ef11c,7,unknown merchant,26.0,2025-03-09 18:28:00,Other
+ed1f500f,7,paid to navinya medical,120.0,2025-03-08 21:58:00,Other
+7badccf6,7,paid to smile dental clinic,100.0,2025-03-08 21:17:00,Personal Care
+01be999b,7,received from devashri jr,20.0,2025-03-07 15:08:00,Other
+b83d6b29,7,received from devashri jr,12.0,2025-03-07 15:08:00,Other
+73ca7020,7,paid to rucha more,40.0,2025-03-06 17:33:00,Gifts
+f2508476,7,paid to saguna kacharu donde,24.0,2025-03-06 17:04:00,Other
+aeb422f5,7,received from devashri jr,516.0,2025-03-05 15:55:00,Other
+740c07bf,7,paid to avenue supermarts ltd,1019.66,2025-03-05 15:11:00,Shopping
+c7bd62ba,7,paid to radhika kkw,100.0,2025-03-05 12:41:00,Other
+d82c69ad,7,paid to mr uday pragnesh shah,50.0,2025-03-03 13:19:00,Other
+7b4a123d,7,received from krishna  singh,50.0,2025-03-03 13:14:00,Other
+b6afc5fb,7,paid to mr uday pragnesh shah,50.0,2025-03-01 16:36:00,Other
+c975ca7e,7,received from sanchit manik shelake,50.0,2025-03-01 16:13:00,Other
+d726e172,7,paid to beauty   style launch,200.0,2025-02-24 14:15:00,Other
+3bf7b695,7,paid to navinya medical,170.0,2025-02-24 13:13:00,Other
+b729f6ca,7,paid to nandini,20.0,2025-02-21 15:27:00,Personal Care
+3d5065e8,7,paid to shri varada tea and snacks,20.0,2025-02-18 16:14:00,Food
+efb68cb2,7,paid to devashri jr,20.0,2025-02-15 18:17:00,Other
+229ed6ac,7,paid to samrudhi pawar,45.0,2025-02-15 17:57:00,Other
+7709bd29,7,received from rucha more,20.0,2025-02-15 17:51:00,Gifts
+85b52169,7,paid to samrudhi pawar,124.0,2025-02-15 07:59:00,Other
+d31aec5b,7,paid to nandini,50.0,2025-02-12 20:49:00,Personal Care
+754a475a,7,paid to jai mata di south indian,40.0,2025-02-11 12:37:00,Food
+42e2f2e6,7,received from siddhi didi,50.0,2025-02-06 13:21:00,Gifts
+ec05d1a0,7,paid to siddhi didi,500.0,2025-02-06 00:04:00,Gifts
+78d3f6d8,7,received from devashri jr,20.0,2025-02-05 19:22:00,Other
+4debb5e5,7,received from devashri jr,19.2,2025-02-05 19:21:00,Other
+706ba27c,7,received from devashri jr,39.2,2025-02-05 18:53:00,Other
+33de7957,7,paid to nisha didi kkw,38.0,2025-02-05 18:53:00,Other
+29a8c678,7,received from nandini,17.0,2025-02-03 17:58:00,Personal Care
+5d0e1590,7,paid to balaji krupa kirana,62.0,2025-02-01 18:20:00,Food
+01595450,7,paid to gaikwad dairy,50.0,2025-02-01 18:15:00,Food
+ebac0a59,7,paid to ankush nandu jadhav,22.0,2025-01-31 18:33:00,Personal Care
+f9aa10e3,7,received from devashri jr,180.0,2025-01-30 22:18:00,Other
+117c9d58,7,received from nandini,30.0,2025-01-30 11:10:00,Personal Care
+4ed58087,7,paid to nisha didi kkw,170.0,2025-01-29 19:04:00,Other
+74246cd5,7,paid to shree balaji juies center,180.0,2025-01-29 14:54:00,Food
+51207964,7,paid to sachin daulat shelke,300.0,2025-01-29 09:56:00,Other
+ae324248,7,paid to hotel saikrupa,60.0,2025-01-29 08:47:00,Food
+171449e8,7,received from siddhi didi,22.0,2025-01-28 22:52:00,Gifts
+ba9d2a55,7,unknown merchant,22.0,2025-01-28 22:44:00,Other
+88cd928d,7,paid to nandini,105.0,2025-01-28 22:25:00,Personal Care
+4faba315,7,received from nandini,105.0,2025-01-28 22:22:00,Personal Care
+742f46d7,7,received from devashri jr,130.0,2025-01-28 20:46:00,Other
+b07b1ead,7,paid to shree balaji juies center,60.0,2025-01-28 16:34:00,Food
+0b338c39,7,received from srushti yeole malegaon,20.0,2025-01-28 16:10:00,Other
+8075a28c,7,received from srushti yeole malegaon,20.0,2025-01-28 16:09:00,Other
+2aaf3415,7,paid to golus roll,20.0,2025-01-28 15:05:00,Food
+7ee6719f,7,paid to golus roll,180.0,2025-01-28 15:05:00,Food
+1804e1a3,7,unknown merchant,63.0,2025-01-28 12:35:00,Other
+40e43fd5,7,paid to sachin daulat shelke,300.0,2025-01-28 08:50:00,Other
+2c7c2c4e,7,received from suchita patil,400.0,2025-01-26 16:29:00,Other
+baa43bce,7,received from nandini,60.0,2025-01-25 19:57:00,Personal Care
+22ad3612,7,paid to neha jadhav  ai ds,40.0,2025-01-25 14:47:00,Other
+2a714570,7,paid to gp chat bhandar,18.0,2025-01-24 18:30:00,Food
+3612f277,7,paid to shubh alankar,10.0,2025-01-24 18:13:00,Utilities
+defacec5,7,unknown merchant,600.0,2025-01-24 15:23:00,Other
+060bace6,7,paid to neha jadhav  ai ds,80.0,2025-01-24 13:06:00,Other
+e7097ddd,7,received from siddhi didi,150.0,2025-01-23 00:38:00,Gifts
+97eecf97,7,paid to golus roll,205.0,2025-01-22 12:37:00,Food
+23d1f389,7,paid to prataprao dinkarrao chavan,40.0,2025-01-21 11:29:00,Other
+e9ca3fc9,7,paid to aditya xerox and stationery,36.0,2025-01-21 11:25:00,Transportation
+8aa15e58,7,paid to rucha more,130.0,2025-01-20 19:08:00,Gifts
+dc083484,7,received from siddhi didi,50.0,2025-01-19 22:15:00,Gifts
+b8baaf18,7,paid to siddhi didi,50.0,2025-01-19 22:14:00,Gifts
+351a5519,7,received from siddhi didi,30.0,2025-01-19 15:29:00,Gifts
+fe6f5561,7,paid to devashri jr,60.0,2025-01-19 15:15:00,Other
+d90a5cd0,7,paid to siddhi didi,70.0,2025-01-19 15:13:00,Gifts
+bf74a66a,7,received from siddhi didi,220.0,2025-01-19 13:03:00,Gifts
+08f4d8bc,7,received from devashri jr,190.0,2025-01-19 12:59:00,Other
+a4b873cc,7,paid to peruchi wadi,850.0,2025-01-19 12:59:00,Shopping
+c6a0b02d,7,paid to devashri jr,80.0,2025-01-18 19:00:00,Other
+7e93817b,7,paid to ruchira jawale ai ds,90.0,2025-01-18 17:35:00,Other
+bfaaffda,7,received from nisha didi kkw,18.0,2025-01-18 00:28:00,Other
+b2b9cb7e,7,received from siddhi didi,15.0,2025-01-17 20:53:00,Gifts
+feabddf0,7,paid to royal bakers and swe,35.0,2025-01-17 18:31:00,Food
+a8c7b500,7,paid to rekha ramdas bunde,40.0,2025-01-17 18:24:00,Food
+f41db137,7,received from siddhi didi,30.0,2025-01-16 21:59:00,Gifts
+a993a2a5,7,paid to karans khau galli,90.0,2025-01-16 21:32:00,Food
+3a25e279,7,received from devashri jr,10.0,2025-01-16 19:26:00,Other
+8b7e4137,7,received from siddhi didi,10.0,2025-01-15 22:58:00,Gifts
+39fbe914,7,paid to siddhi didi,10.0,2025-01-15 22:56:00,Gifts
+04433d53,7,received from siddhi didi,10.0,2025-01-15 22:54:00,Gifts
+ea3cbe61,7,paid to karans khau galli,30.0,2025-01-15 21:29:00,Food
+ee168531,7,paid to priyank ravikiran phulpagar,64.0,2025-01-15 14:06:00,Other
+4c6705c2,7,paid to neha jadhav  ai ds,200.0,2025-01-15 14:04:00,Other
+62cfd515,7,received from siddhi didi,90.0,2025-01-12 18:30:00,Gifts
+e4092c39,7,received from devashri jr,150.0,2025-01-12 18:20:00,Other
+10b0bc6d,7,received from siddhi didi,40.0,2025-01-12 17:37:00,Gifts
+c9dd4ae6,7,paid to sayantara,205.0,2025-01-12 17:34:00,Food
+dc87c502,7,paid to ambika collection,250.0,2025-01-12 16:53:00,Shopping
+e7828633,7,received from devashri jr,70.0,2025-01-12 16:21:00,Other
+53607a8a,7,received from siddhi didi,60.0,2025-01-12 16:20:00,Gifts
+abdc802f,7,paid to the juice farm,40.0,2025-01-12 16:14:00,Food
+b9f19145,7,paid to the juice farm,190.0,2025-01-12 16:14:00,Food
+76f08d0d,7,paid to prabhat tea depot,20.0,2025-01-12 15:59:00,Food
+bdaceb37,7,paid to new india book house,950.0,2025-01-12 14:48:00,Education
+f5a44200,7,received from siddhi didi,950.0,2025-01-12 14:48:00,Gifts
+d4175b96,7,received from siddhi didi,20.0,2025-01-12 14:45:00,Gifts
+e728bdbb,7,received from nandini,100.0,2025-01-10 18:51:00,Personal Care
+ecaef25c,7,paid to moon light resto,130.0,2025-01-10 16:22:00,Food
+a67183a0,7,received from neha jadhav  ai ds,130.0,2025-01-10 16:22:00,Other
+ace8bf72,7,paid to golus roll,135.0,2025-01-10 15:58:00,Food
+20001ef2,7,paid to golus foods,45.0,2025-01-10 15:58:00,Food
+d1b7acc3,7,received from rucha more,249.0,2025-01-10 14:51:00,Gifts
+74e1a3c0,7,paid to rucha ravindra more,249.0,2025-01-09 22:36:00,Gifts
+d90006b1,7,paid to nandini,75.5,2025-01-07 18:29:00,Personal Care
+91bc93d3,7,paid to shivaji karbhari gavhane,30.0,2025-01-07 16:02:00,Other
+1e04cb2f,7,paid to bhushan mama,5000.0,2025-01-05 19:18:00,Education
+aa8c5e52,7,paid to datta footwear,10.0,2025-01-05 18:24:00,Shopping
+551866bb,7,paid to g p sweets,80.0,2025-01-04 15:55:00,Food
+03a8c4db,7,received from priti magar,30.0,2025-01-02 17:14:00,Other
+3e4e51e0,7,received from neha jadhav  ai ds,40.0,2025-01-02 16:31:00,Other
+340c076c,7,paid to moon light resto,220.0,2025-01-02 16:30:00,Food

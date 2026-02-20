@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Extracted Text - {{ filename }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Extracted Text: {{ filename }}</h2>
+        <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary">Back</a>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header">Raw Extracted Text</div>
+        <div class="card-body" style="white-space:pre-wrap; max-height:360px; overflow:auto;">
+            {% if extracted_text %}
+                {{ extracted_text }}
+            {% else %}
+                <div class="text-muted">No extracted text available.</div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-header">Parsed Transactions</div>
+        <div class="card-body">
+            {% if transactions and transactions|length > 0 %}
+                <div class="table-responsive">
+                    <table class="table table-sm table-striped">
+                        <thead>
+                            <tr>
+                                {% for col in transactions[0].keys() %}
+                                    <th>{{ col }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in transactions %}
+                                <tr>
+                                    {% for val in row.values() %}
+                                        <td>{{ val }}</td>
+                                    {% endfor %}
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <div class="text-muted">No transactions parsed from this document.</div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

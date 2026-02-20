@@ -1,0 +1,550 @@
+{% extends "base.html" %}
+
+{% block title %}{{ document.original_filename }} - SecureDoc Locker{% endblock %}
+
+{% block extra_css %}
+<style>
+    .document-container {
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        padding: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    .document-preview {
+        width: 100%;
+        min-height: 600px;
+        border: 1px solid #dee2e6;
+        border-radius: 8px;
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #f8f9fa;
+        overflow: hidden;
+    }
+    
+    .document-preview iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+    
+    .document-preview img {
+        max-width: 100%;
+        max-height: 600px;
+        object-fit: contain;
+    }
+    
+    .document-preview .unsupported-file {
+        text-align: center;
+        padding: 2rem;
+        color: #6c757d;
+    }
+    
+    .document-actions {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .document-details {
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        padding: 1.5rem;
+    }
+    
+    .detail-item {
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #e9ecef;
+    }
+    
+    .detail-item:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+    
+    .detail-label {
+        font-weight: 600;
+        color: #495057;
+        margin-bottom: 0.25rem;
+    }
+    
+    .detail-value {
+        color: #212529;
+    }
+    
+    .tag {
+        display: inline-block;
+        background-color: #e9ecef;
+        color: #495057;
+        padding: 0.25rem 0.5rem;
+        border-radius: 50rem;
+        font-size: 0.8rem;
+        margin-right: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .document-notes {
+        white-space: pre-line;
+    }
+    
+    .file-icon-large {
+        font-size: 5rem;
+        color: #6c757d;
+        margin-bottom: 1rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>{{ document.original_filename }}</h1>
+        <div>
+            <a href="{{ url_for('dashboard') }}" class="btn btn-outline-secondary me-2">
+                <i class="bi bi-arrow-left me-1"></i> Back to Dashboard
+            </a>
+            <div class="btn-group">
+                <a href="{{ url_for('download_document', document_id=document.id) }}" class="btn btn-primary">
+                    <i class="bi bi-download me-1"></i> Download
+                </a>
+                <!-- Extracted-text icon (opens modal) -->
+                <button type="button" class="btn btn-outline-secondary ms-2" id="openExtractedModal" data-filename="{{ document.original_filename }}" title="View extracted text">
+                    <i class="bi bi-file-earmark-text"></i>
+                </button>
+                <button type="button" class="btn btn-primary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown">
+                    <span class="visually-hidden">Toggle Dropdown</span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editModal">
+                        <i class="bi bi-pencil-square me-2"></i>Edit Details
+                    </a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item text-danger" href="#" data-bs-toggle="modal" data-bs-target="#deleteModal">
+                        <i class="bi bi-trash me-2"></i>Delete
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="document-container">
+                <div class="document-preview">
+                    {% if document.file_type in ['pdf'] %}
+                        <iframe src="{{ url_for('view_document_content', document_id=document.id) }}"></iframe>
+                    {% elif document.file_type in ['jpg', 'jpeg', 'png', 'gif'] %}
+                        <img src="{{ url_for('view_document_content', document_id=document.id) }}" 
+                             alt="{{ document.original_filename }}" class="img-fluid">
+                    {% else %}
+                        <div class="unsupported-file">
+                            <i class="file-icon-large bi bi-file-earmark"></i>
+                            <p class="mt-2">Preview not available for this file type.</p>
+                            <a href="{{ url_for('download_document', document_id=document.id) }}" class="btn btn-primary mt-2">
+                                <i class="bi bi-download me-1"></i> Download File
+                            </a>
+                        </div>
+                    {% endif %}
+                </div>
+                
+                <div class="document-actions">
+                    <button class="btn btn-outline-secondary" id="zoomIn">
+                        <i class="bi bi-zoom-in"></i>
+                    </button>
+                    <button class="btn btn-outline-secondary" id="zoomOut">
+                        <i class="bi bi-zoom-out"></i>
+                    </button>
+                    <button class="btn btn-outline-secondary" id="fitWidth">
+                        <i class="bi bi-arrows-angle-expand"></i> Fit Width
+                    </button>
+                    <div class="btn-group ms-auto">
+                        <button class="btn btn-outline-secondary" id="rotateLeft">
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                        </button>
+                        <button class="btn btn-outline-secondary" id="rotateRight">
+                            <i class="bi bi-arrow-clockwise"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <h4 class="mb-3">Document Details</h4>
+                <div class="document-notes">
+                    <!-- Extracted text display area -->
+                    <div class="mb-3">
+                        <h6>Extracted Text</h6>
+                        {% if document.extracted_text %}
+                            <div class="card p-3" id="extractedText" style="white-space:pre-wrap; max-height:240px; overflow:auto;">
+                                {{ document.extracted_text }}
+                            </div>
+                        {% else %}
+                            <div class="text-muted">No extracted text available. Click "Extract" to run OCR.</div>
+                        {% endif %}
+                    </div>
+                    {% if document.notes %}
+                        {{ document.notes }}
+                    {% else %}
+                        <p class="text-muted">No additional notes provided.</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-4">
+            <div class="document-details">
+                <h5 class="mb-4">Document Information</h5>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Document Type</div>
+                    <div class="detail-value">
+                        <span class="badge bg-primary">{{ document.document_type|title if document.document_type else 'Not specified' }}</span>
+                    </div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">File Name</div>
+                    <div class="detail-value">{{ document.original_filename }}</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">File Type</div>
+                    <div class="detail-value">{{ document.file_type|upper }}</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">File Size</div>
+                    <div class="detail-value">
+                        {% if document.file_size < 1024 %}
+                            {{ document.file_size }} bytes
+                        {% elif document.file_size < 1048576 %}
+                            {{ "%.2f"|format(document.file_size / 1024) }} KB
+                        {% else %}
+                            {{ "%.2f"|format(document.file_size / 1048576) }} MB
+                        {% endif %}
+                    </div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Uploaded On</div>
+                    <div class="detail-value">{{ document.created_at.strftime('%B %d, %Y %I:%M %p') }}</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Last Modified</div>
+                    <div class="detail-value">{{ document.updated_at.strftime('%B %d, %Y %I:%M %p') if document.updated_at else 'Never' }}</div>
+                </div>
+                
+                <div class="detail-item">
+                    <div class="detail-label">Tags</div>
+                    <div class="detail-value">
+                        {% if document.tags %}
+                            {% for tag in document.tags.split(',') %}
+                                <span class="tag">{{ tag }}</span>
+                            {% endfor %}
+                        {% else %}
+                            <span class="text-muted">No tags</span>
+                        {% endif %}
+                    </div>
+                </div>
+                
+                {% if document.document_type == 'warranty' and document.warranty_start_date and document.warranty_end_date %}
+                {% set days_remaining = (document.warranty_end_date - now).days %}
+                <div class="detail-item">
+                    <div class="detail-label">Warranty Period</div>
+                    <div class="detail-value">
+                        <div class="mb-2">
+                            <span class="badge {% if days_remaining > 30 %}bg-success{% elif days_remaining > 0 %}bg-warning{% else %}bg-danger{% endif %} mb-2">
+                                {% if days_remaining > 0 %}
+                                    {{ days_remaining }} days remaining
+                                {% else %}
+                                    Expired {{ -days_remaining }} days ago
+                                {% endif %}
+                            </span>
+                            <div class="progress" style="height: 5px;">
+                                {% set warranty_duration = (document.warranty_end_date - document.warranty_start_date).days %}
+                                {% set days_used = (now - document.warranty_start_date).days %}
+                                {% set percentage_used = [100, (days_used / warranty_duration * 100)|round(1)]|min %}
+                                <div class="progress-bar {% if days_remaining > 30 %}bg-success{% elif days_remaining > 0 %}bg-warning{% else %}bg-danger{% endif %}" 
+                                     role="progressbar" 
+                                     style="width: {{ percentage_used }}%;" 
+                                     aria-valuenow="{{ percentage_used }}" 
+                                     aria-valuemin="0" 
+                                     aria-valuemax="100">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between text-muted small">
+                            <span>{{ document.warranty_start_date.strftime('%b %d, %Y') }}</span>
+                            <span>{{ document.warranty_end_date.strftime('%b %d, %Y') }}</span>
+                        </div>
+                    </div>
+                </div>
+                {% endif %}
+                
+                <div class="detail-item">
+                    <div class="detail-label">Security</div>
+                    <div class="detail-value">
+                        {% if document.is_encrypted %}
+                            <i class="bi bi-lock-fill text-success me-1"></i> Encrypted
+                        {% else %}
+                            <i class="bi bi-unlock-fill text-muted me-1"></i> Not encrypted
+                        {% endif %}
+                    </div>
+                </div>
+                
+                <div class="mt-4">
+                    <a href="#" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#versionHistoryModal">
+                        <i class="bi bi-clock-history me-1"></i> Version History
+                    </a>
+                    <a href="#" class="btn btn-outline-secondary btn-sm ms-2" data-bs-toggle="modal" data-bs-target="#activityLogModal">
+                        <i class="bi bi-list-check me-1"></i> Activity Log
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="deleteModalLabel">Delete Document</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to delete <strong>{{ document.original_filename }}</strong>? This action cannot be undone.</p>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="confirmDelete">
+                    <label class="form-check-label" for="confirmDelete">
+                        Yes, I understand this will permanently delete the document
+                    </label>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-danger" id="confirmDeleteBtn" disabled>
+                    <i class="bi bi-trash me-1"></i> Delete Permanently
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Edit Document Details Modal -->
+<div class="modal fade" id="editModal" tabindex="-1" aria-labelledby="editModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="editModalLabel">Edit Document Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form action="{{ url_for('update_document', document_id=document.id) }}" method="POST">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="documentName" class="form-label">Document Name</label>
+                        <input type="text" class="form-control" id="documentName" name="document_name" 
+                               value="{{ document.original_filename }}" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="documentType" class="form-label">Document Type</label>
+                        <select class="form-select" id="documentType" name="document_type" required>
+                            <option value="" disabled>Select document type</option>
+                            <option value="receipt" {% if document.document_type == 'receipt' %}selected{% endif %}>Receipt</option>
+                            <option value="warranty" {% if document.document_type == 'warranty' %}selected{% endif %}>Warranty Card</option>
+                            <option value="id" {% if document.document_type == 'id' %}selected{% endif %}>ID Proof</option>
+                            <option value="bill" {% if document.document_type == 'bill' %}selected{% endif %}>Bill/Invoice</option>
+                            <option value="certificate" {% if document.document_type == 'certificate' %}selected{% endif %}>Certificate</option>
+                            <option value="contract" {% if document.document_type == 'contract' %}selected{% endif %}>Contract</option>
+                            <option value="other" {% if not document.document_type or document.document_type == 'other' %}selected{% endif %}>Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="documentTags" class="form-label">Tags</label>
+                        <input type="text" class="form-control" id="documentTags" name="document_tags" 
+                               value="{{ document.tags if document.tags }}" placeholder="e.g., electronics, warranty, 2023">
+                        <div class="form-text">Separate tags with commas</div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="documentNotes" class="form-label">Notes</label>
+                        <textarea class="form-control" id="documentNotes" name="document_notes" 
+                                 rows="4" placeholder="Add any additional information about this document">{{ document.notes if document.notes }}</textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Delete confirmation
+        const confirmDeleteCheckbox = document.getElementById('confirmDelete');
+        const confirmDeleteBtn = document.getElementById('confirmDeleteBtn');
+        
+        if (confirmDeleteCheckbox && confirmDeleteBtn) {
+            confirmDeleteCheckbox.addEventListener('change', function() {
+                confirmDeleteBtn.disabled = !this.checked;
+            });
+
+            confirmDeleteBtn.addEventListener('click', function() {
+                this.disabled = true;
+                this.innerHTML = `<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Deleting...`;
+
+                fetch(`/api/document/{{ document.id }}`, {
+                    method: 'DELETE',
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        window.location.href = "{{ url_for('dashboard') }}";
+                    } else {
+                        alert('Error: ' + (data.error || 'Could not delete document.'));
+                        this.disabled = false;
+                        this.innerHTML = '<i class="bi bi-trash me-1"></i> Delete Permanently';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('An unexpected error occurred. Please try again.');
+                    this.disabled = false;
+                    this.innerHTML = '<i class="bi bi-trash me-1"></i> Delete Permanently';
+                });
+            });
+        }
+        
+        // Document preview controls
+        const zoomInBtn = document.getElementById('zoomIn');
+        const zoomOutBtn = document.getElementById('zoomOut');
+        const fitWidthBtn = document.getElementById('fitWidth');
+        const rotateLeftBtn = document.getElementById('rotateLeft');
+        const rotateRightBtn = document.getElementById('rotateRight');
+        const previewElement = document.querySelector('.document-preview img, .document-preview iframe');
+        
+        let currentScale = 1;
+        let currentRotation = 0;
+        
+        if (previewElement) {
+            // Zoom in
+            if (zoomInBtn) {
+                zoomInBtn.addEventListener('click', function() {
+                    currentScale += 0.1;
+                    previewElement.style.transform = `scale(${currentScale}) rotate(${currentRotation}deg)`;
+                });
+            }
+            
+            // Zoom out
+            if (zoomOutBtn) {
+                zoomOutBtn.addEventListener('click', function() {
+                    if (currentScale > 0.2) {
+                        currentScale -= 0.1;
+                        previewElement.style.transform = `scale(${currentScale}) rotate(${currentRotation}deg)`;
+                    }
+                });
+            }
+            
+            // Fit width
+            if (fitWidthBtn) {
+                fitWidthBtn.addEventListener('click', function() {
+                    currentScale = 1;
+                    currentRotation = 0;
+                    previewElement.style.transform = 'scale(1) rotate(0deg)';
+                    
+                    // Scroll to top of preview
+                    previewElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            }
+            
+            // Rotate left
+            if (rotateLeftBtn) {
+                rotateLeftBtn.addEventListener('click', function() {
+                    currentRotation -= 90;
+                    previewElement.style.transform = `scale(${currentScale}) rotate(${currentRotation}deg)`;
+                });
+            }
+            
+            // Rotate right
+            if (rotateRightBtn) {
+                rotateRightBtn.addEventListener('click', function() {
+                    currentRotation += 90;
+                    previewElement.style.transform = `scale(${currentScale}) rotate(${currentRotation}deg)`;
+                });
+            }
+        }
+    });
+</script>
+{% endblock %}
+
+<!-- Extracted Text Modal -->
+<div class="modal fade" id="extractedModal" tabindex="-1" aria-labelledby="extractedModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="extractedModalLabel">Extracted Text</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div id="extractedTextContent" style="white-space:pre-wrap; max-height:400px; overflow:auto;">{% if document.extracted_text %}{{ document.extracted_text }}{% else %}<div class="text-muted">No extracted text available. Click "Run OCR" to extract text from this document.</div>{% endif %}</div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="runOcrBtn">Run OCR</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+    const openBtn = document.getElementById('openExtractedModal');
+    const extractedModal = new bootstrap.Modal(document.getElementById('extractedModal'));
+    const contentDiv = document.getElementById('extractedTextContent');
+    const runOcrBtn = document.getElementById('runOcrBtn');
+
+    if (openBtn) {
+        openBtn.addEventListener('click', function(){
+            // Open modal and ensure content shows current extracted text
+            extractedModal.show();
+        });
+    }
+
+    if (runOcrBtn) {
+        runOcrBtn.addEventListener('click', function(){
+            const filename = openBtn.getAttribute('data-filename');
+            runOcrBtn.disabled = true;
+            runOcrBtn.innerText = 'Running OCR...';
+            fetch(`/api/extract/${encodeURIComponent(filename)}`, { method: 'POST' })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        contentDiv.innerText = data.text || 'No text extracted';
+                    } else {
+                        contentDiv.innerText = data.error || 'Extraction failed';
+                    }
+                })
+                .catch(e => {
+                    contentDiv.innerText = 'Unexpected error during extraction';
+                    console.error(e);
+                })
+                .finally(() => {
+                    runOcrBtn.disabled = false;
+                    runOcrBtn.innerText = 'Run OCR';
+                });
+        });
+    }
+});
+</script>
